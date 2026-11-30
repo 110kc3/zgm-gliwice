@@ -6372,9 +6372,10 @@
           "starting_price_pln": 80910,
           "outcome": "active",
           "area_m2": 18.06,
-          "detail_url": "https://zgm-gliwice.pl/zwyciestwa-34-9a-12-10-2026-r/",
-          "wadium_deadline": "2026-11-24",
-          "viewing_date": "2026-11-18",
+          "detail_url": "https://bip.gliwice.eu/sprzedaz-przetarg-30112026-ul-krolowej-jadwigi-418-ul-wincentego-styczynskiego-1413-ul-mewy-39-ul-ks-marcina-strzody-38-lokale-mieszkalne-al-wojciecha-korfantego-17i-ul-zwyciestwa-349a-lokale-uzytkowe",
+          "wadium_deadline": null,
+          "viewing_date": null,
+          "source": "bip",
           "bip_url": "https://bip.gliwice.eu/sprzedaz-przetarg-30112026-ul-krolowej-jadwigi-418-ul-wincentego-styczynskiego-1413-ul-mewy-39-ul-ks-marcina-strzody-38-lokale-mieszkalne-al-wojciecha-korfantego-17i-ul-zwyciestwa-349a-lokale-uzytkowe"
         },
         {
@@ -6543,9 +6544,10 @@
           "starting_price_pln": 184230,
           "outcome": "active",
           "area_m2": 28,
-          "detail_url": "https://zgm-gliwice.pl/mewy-3-9-19-10-2026-r/",
-          "wadium_deadline": "2026-10-13",
-          "viewing_date": "2026-10-07",
+          "detail_url": "https://bip.gliwice.eu/sprzedaz-przetarg-30112026-ul-krolowej-jadwigi-418-ul-wincentego-styczynskiego-1413-ul-mewy-39-ul-ks-marcina-strzody-38-lokale-mieszkalne-al-wojciecha-korfantego-17i-ul-zwyciestwa-349a-lokale-uzytkowe",
+          "wadium_deadline": null,
+          "viewing_date": null,
+          "source": "bip",
           "bip_url": "https://bip.gliwice.eu/sprzedaz-przetarg-30112026-ul-krolowej-jadwigi-418-ul-wincentego-styczynskiego-1413-ul-mewy-39-ul-ks-marcina-strzody-38-lokale-mieszkalne-al-wojciecha-korfantego-17i-ul-zwyciestwa-349a-lokale-uzytkowe"
         },
         {
@@ -7003,6 +7005,40 @@
           "kind": "unknown",
           "outcome": "announced",
           "wykaz_no": "ZGM/DS/241/2026"
+        }
+      ]
+    },
+    {
+      "key": "wolnosci|64|2",
+      "street": "Wolności",
+      "street_norm": "wolnosci",
+      "building": "64",
+      "apt": "2",
+      "kind": "unknown",
+      "listings": [
+        {
+          "date": null,
+          "round": null,
+          "kind": "unknown",
+          "outcome": "announced",
+          "wykaz_no": "ZGM/DS/254/2026"
+        }
+      ]
+    },
+    {
+      "key": "krupnicza|12|9",
+      "street": "Krupnicza",
+      "street_norm": "krupnicza",
+      "building": "12",
+      "apt": "9",
+      "kind": "unknown",
+      "listings": [
+        {
+          "date": null,
+          "round": null,
+          "kind": "unknown",
+          "outcome": "announced",
+          "wykaz_no": "ZGM/DS/223/2026"
         }
       ]
     }

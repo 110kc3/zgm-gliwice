@@ -3,128 +3,6 @@
   "city": "gliwice",
   "listings": [
     {
-      "kind": "mieszkalny",
-      "address_raw": "Kr. Jadwigi 4/18",
-      "address": {
-        "street": "Kr. Jadwigi",
-        "street_norm": "kr jadwigi",
-        "building": "4",
-        "apt": "18",
-        "key": "kr jadwigi|4|18",
-        "warning": null
-      },
-      "auction_date": "2026-11-30",
-      "area_m2": 34.86,
-      "starting_price_pln": 169500,
-      "detail_url": "https://zgm-gliwice.pl/kr-jadwigi-4-18-30-11-2026-r/",
-      "wadium_deadline": "2026-11-24",
-      "viewing_date": "2026-11-16",
-      "round": 1,
-      "round_source": "inferred"
-    },
-    {
-      "kind": "mieszkalny",
-      "address_raw": "W. Styczyńskiego 14/13",
-      "address": {
-        "street": "W. Styczyńskiego",
-        "street_norm": "w styczynskiego",
-        "building": "14",
-        "apt": "13",
-        "key": "w styczynskiego|14|13",
-        "warning": null
-      },
-      "auction_date": "2026-11-30",
-      "area_m2": 36.73,
-      "starting_price_pln": 189360,
-      "detail_url": "https://zgm-gliwice.pl/w-styczynskiego-14-13-12-10-2026-r/",
-      "wadium_deadline": "2026-11-24",
-      "viewing_date": "2026-11-19",
-      "round": 2,
-      "round_source": "inferred"
-    },
-    {
-      "kind": "mieszkalny",
-      "address_raw": "Mewy 3/9",
-      "address": {
-        "street": "Mewy",
-        "street_norm": "mewy",
-        "building": "3",
-        "apt": "9",
-        "key": "mewy|3|9",
-        "warning": null
-      },
-      "auction_date": "2026-11-30",
-      "area_m2": 28,
-      "starting_price_pln": 184230,
-      "detail_url": "https://zgm-gliwice.pl/mewy-3-9-19-10-2026-r/",
-      "bip_url": "https://bip.gliwice.eu/sprzedaz-przetarg-30112026-ul-krolowej-jadwigi-418-ul-wincentego-styczynskiego-1413-ul-mewy-39-ul-ks-marcina-strzody-38-lokale-mieszkalne-al-wojciecha-korfantego-17i-ul-zwyciestwa-349a-lokale-uzytkowe",
-      "round": 2,
-      "round_source": "explicit",
-      "wadium_deadline": "2026-10-13",
-      "viewing_date": "2026-10-07"
-    },
-    {
-      "kind": "mieszkalny",
-      "address_raw": "Ks. M. Strzody 3/8",
-      "address": {
-        "street": "Ks. M. Strzody",
-        "street_norm": "ks m strzody",
-        "building": "3",
-        "apt": "8",
-        "key": "ks m strzody|3|8",
-        "warning": null
-      },
-      "auction_date": "2026-11-30",
-      "area_m2": 56.61,
-      "starting_price_pln": 313290,
-      "detail_url": "https://zgm-gliwice.pl/ks-marcina-strzody-3-8-19-10-2026-r/",
-      "wadium_deadline": "2026-10-13",
-      "viewing_date": "2026-10-06",
-      "round": 2,
-      "round_source": "inferred"
-    },
-    {
-      "kind": "uzytkowy",
-      "address_raw": "Al. W. Korfantego 17/I",
-      "address": {
-        "street": "W. Korfantego",
-        "street_norm": "w korfantego",
-        "building": "17",
-        "apt": "I",
-        "key": "w korfantego|17|I",
-        "warning": null
-      },
-      "auction_date": "2026-11-30",
-      "area_m2": 41.14,
-      "starting_price_pln": 137440,
-      "detail_url": "https://zgm-gliwice.pl/al-w-korfantego-17-i-19-10-2026-r/",
-      "wadium_deadline": "2026-10-13",
-      "viewing_date": "2026-10-05",
-      "round": 1,
-      "round_source": "inferred"
-    },
-    {
-      "kind": "uzytkowy",
-      "address_raw": "Zwycięstwa 34/9a",
-      "address": {
-        "street": "Zwycięstwa",
-        "street_norm": "zwyciestwa",
-        "building": "34",
-        "apt": "9A",
-        "key": "zwyciestwa|34|9A",
-        "warning": null
-      },
-      "auction_date": "2026-11-30",
-      "area_m2": 18.06,
-      "starting_price_pln": 80910,
-      "detail_url": "https://zgm-gliwice.pl/zwyciestwa-34-9a-12-10-2026-r/",
-      "bip_url": "https://bip.gliwice.eu/sprzedaz-przetarg-30112026-ul-krolowej-jadwigi-418-ul-wincentego-styczynskiego-1413-ul-mewy-39-ul-ks-marcina-strzody-38-lokale-mieszkalne-al-wojciecha-korfantego-17i-ul-zwyciestwa-349a-lokale-uzytkowe",
-      "round": 3,
-      "round_source": "explicit",
-      "wadium_deadline": "2026-11-24",
-      "viewing_date": "2026-11-18"
-    },
-    {
       "kind": "uzytkowy",
       "address_raw": "Prymasa Stefana Wyszyńskiego 14D/V",
       "address": {
@@ -265,6 +143,26 @@
       "viewing_date": null
     },
     {
+      "kind": "uzytkowy",
+      "address_raw": "Zwycięstwa 34/9a",
+      "address": {
+        "street": "Zwycięstwa",
+        "street_norm": "zwyciestwa",
+        "building": "34",
+        "apt": "9A",
+        "key": "zwyciestwa|34|9A",
+        "warning": null
+      },
+      "auction_date": "2026-11-30",
+      "area_m2": 18.06,
+      "starting_price_pln": 80910,
+      "round": 3,
+      "detail_url": "https://bip.gliwice.eu/sprzedaz-przetarg-30112026-ul-krolowej-jadwigi-418-ul-wincentego-styczynskiego-1413-ul-mewy-39-ul-ks-marcina-strzody-38-lokale-mieszkalne-al-wojciecha-korfantego-17i-ul-zwyciestwa-349a-lokale-uzytkowe",
+      "source": "bip",
+      "wadium_deadline": null,
+      "viewing_date": null
+    },
+    {
       "kind": "mieszkalny",
       "address_raw": "Wincentego Styczyńskiego 14/13",
       "address": {
@@ -279,6 +177,26 @@
       "area_m2": 36.73,
       "starting_price_pln": 189360,
       "round": 3,
+      "detail_url": "https://bip.gliwice.eu/sprzedaz-przetarg-30112026-ul-krolowej-jadwigi-418-ul-wincentego-styczynskiego-1413-ul-mewy-39-ul-ks-marcina-strzody-38-lokale-mieszkalne-al-wojciecha-korfantego-17i-ul-zwyciestwa-349a-lokale-uzytkowe",
+      "source": "bip",
+      "wadium_deadline": null,
+      "viewing_date": null
+    },
+    {
+      "kind": "mieszkalny",
+      "address_raw": "Mewy 3/9",
+      "address": {
+        "street": "Mewy",
+        "street_norm": "mewy",
+        "building": "3",
+        "apt": "9",
+        "key": "mewy|3|9",
+        "warning": null
+      },
+      "auction_date": "2026-11-30",
+      "area_m2": 28,
+      "starting_price_pln": 184230,
+      "round": 2,
       "detail_url": "https://bip.gliwice.eu/sprzedaz-przetarg-30112026-ul-krolowej-jadwigi-418-ul-wincentego-styczynskiego-1413-ul-mewy-39-ul-ks-marcina-strzody-38-lokale-mieszkalne-al-wojciecha-korfantego-17i-ul-zwyciestwa-349a-lokale-uzytkowe",
       "source": "bip",
       "wadium_deadline": null,
@@ -306,48 +224,6 @@
     },
     {
       "kind": "mieszkalny",
-      "address_raw": "Chodkiewicza 10/8",
-      "address": {
-        "street": "Chodkiewicza",
-        "street_norm": "chodkiewicza",
-        "building": "10",
-        "apt": "8",
-        "key": "chodkiewicza|10|8",
-        "warning": null
-      },
-      "auction_date": "2026-11-30",
-      "area_m2": 36.06,
-      "starting_price_pln": 255000,
-      "round": 2,
-      "detail_url": "https://bip.gliwice.eu/sprzedaz-lokal-mieszkalny-przy-ul-chodkiewicza-108-wlasnosc-skarbu-panstwa",
-      "source": "bip",
-      "owner_type": "state_treasury",
-      "wadium_deadline": null,
-      "viewing_date": null
-    },
-    {
-      "kind": "mieszkalny",
-      "address_raw": "Chodkiewicza 12/15",
-      "address": {
-        "street": "Chodkiewicza",
-        "street_norm": "chodkiewicza",
-        "building": "12",
-        "apt": "15",
-        "key": "chodkiewicza|12|15",
-        "warning": null
-      },
-      "auction_date": "2026-11-30",
-      "area_m2": 35.66,
-      "starting_price_pln": 250000,
-      "round": 2,
-      "detail_url": "https://bip.gliwice.eu/sprzedaz-lokal-mieszkalny-przy-ul-chodkiewicza-1215-wlasnosc-skarbu-panstwa",
-      "source": "bip",
-      "owner_type": "state_treasury",
-      "wadium_deadline": null,
-      "viewing_date": null
-    },
-    {
-      "kind": "mieszkalny",
       "address_raw": "PRZYJAŹNI 9/5",
       "address": {
         "street": "PRZYJAŹNI",
@@ -368,6 +244,32 @@
     }
   ],
   "wykaz": [
+    {
+      "wykaz_no": "ZGM/DS/254/2026",
+      "address_raw": "Wolności 64/2",
+      "address": {
+        "street": "Wolności",
+        "street_norm": "wolnosci",
+        "building": "64",
+        "apt": "2",
+        "key": "wolnosci|64|2",
+        "warning": null
+      },
+      "published_date": null
+    },
+    {
+      "wykaz_no": "ZGM/DS/223/2026",
+      "address_raw": "Krupnicza 12/9",
+      "address": {
+        "street": "Krupnicza",
+        "street_norm": "krupnicza",
+        "building": "12",
+        "apt": "9",
+        "key": "krupnicza|12|9",
+        "warning": null
+      },
+      "published_date": null
+    },
     {
       "wykaz_no": "ZGM/DS/255/2026",
       "address_raw": "Dunikowskiego 16/I",
@@ -429,19 +331,6 @@
         "building": "19A",
         "apt": "5",
         "key": "grottgera|19A|5",
-        "warning": null
-      },
-      "published_date": null
-    },
-    {
-      "wykaz_no": "ZGM/DS/101/2026",
-      "address_raw": "Witkiewicza 32/7",
-      "address": {
-        "street": "Witkiewicza",
-        "street_norm": "witkiewicza",
-        "building": "32",
-        "apt": "7",
-        "key": "witkiewicza|32|7",
         "warning": null
       },
       "published_date": null
