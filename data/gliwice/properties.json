@@ -224,7 +224,7 @@
           "round_source": "explicit",
           "kind": "mieszkalny",
           "starting_price_pln": 255000,
-          "outcome": "active",
+          "outcome": "archived",
           "area_m2": 36.06,
           "detail_url": "https://bip.gliwice.eu/sprzedaz-lokal-mieszkalny-przy-ul-chodkiewicza-108-wlasnosc-skarbu-panstwa",
           "wadium_deadline": null,
@@ -249,7 +249,7 @@
           "round_source": "explicit",
           "kind": "mieszkalny",
           "starting_price_pln": 250000,
-          "outcome": "active",
+          "outcome": "archived",
           "area_m2": 35.66,
           "detail_url": "https://bip.gliwice.eu/sprzedaz-lokal-mieszkalny-przy-ul-chodkiewicza-1215-wlasnosc-skarbu-panstwa",
           "wadium_deadline": null,
@@ -285,7 +285,7 @@
           "round": 2,
           "kind": "mieszkalny",
           "starting_price_pln": 313290,
-          "outcome": "active",
+          "outcome": "archived",
           "area_m2": 56.61,
           "detail_url": "https://zgm-gliwice.pl/ks-marcina-strzody-3-8-19-10-2026-r/",
           "wadium_deadline": "2026-10-13",
@@ -313,8 +313,8 @@
           "final_price_pln": null,
           "source_pdf": "https://zgm-gliwice.pl/wp-content/uploads/2026/10/12.10.2026-wyniki-przetargow.pdf",
           "notes": [],
-          "area_m2": 36.73,
-          "round_source": "inferred"
+          "round_source": "inferred",
+          "area_m2": 36.73
         },
         {
           "date": "2026-11-30",
@@ -322,7 +322,7 @@
           "round_source": "explicit",
           "kind": "mieszkalny",
           "starting_price_pln": 189360,
-          "outcome": "active",
+          "outcome": "archived",
           "area_m2": 36.73,
           "detail_url": "https://bip.gliwice.eu/sprzedaz-przetarg-30112026-ul-krolowej-jadwigi-418-ul-wincentego-styczynskiego-1413-ul-mewy-39-ul-ks-marcina-strzody-38-lokale-mieszkalne-al-wojciecha-korfantego-17i-ul-zwyciestwa-349a-lokale-uzytkowe",
           "wadium_deadline": null,
@@ -358,7 +358,7 @@
           "round": 2,
           "kind": "mieszkalny",
           "starting_price_pln": 189360,
-          "outcome": "active",
+          "outcome": "archived",
           "area_m2": 36.73,
           "detail_url": "https://zgm-gliwice.pl/w-styczynskiego-14-13-12-10-2026-r/",
           "wadium_deadline": "2026-11-24",
@@ -386,8 +386,8 @@
           "final_price_pln": null,
           "source_pdf": "https://zgm-gliwice.pl/wp-content/uploads/2026/10/19.10.2026-wyniki-przetargow.pdf",
           "notes": [],
-          "area_m2": 56.61,
-          "round_source": "inferred"
+          "round_source": "inferred",
+          "area_m2": 56.61
         },
         {
           "date": "2026-11-30",
@@ -395,7 +395,7 @@
           "round_source": "explicit",
           "kind": "mieszkalny",
           "starting_price_pln": 313290,
-          "outcome": "active",
+          "outcome": "archived",
           "area_m2": 56.61,
           "detail_url": "https://bip.gliwice.eu/sprzedaz-przetarg-30112026-ul-krolowej-jadwigi-418-ul-wincentego-styczynskiego-1413-ul-mewy-39-ul-ks-marcina-strzody-38-lokale-mieszkalne-al-wojciecha-korfantego-17i-ul-zwyciestwa-349a-lokale-uzytkowe",
           "wadium_deadline": null,
@@ -418,7 +418,7 @@
           "round": 1,
           "kind": "mieszkalny",
           "starting_price_pln": 169500,
-          "outcome": "active",
+          "outcome": "archived",
           "area_m2": 34.86,
           "detail_url": "https://zgm-gliwice.pl/kr-jadwigi-4-18-30-11-2026-r/",
           "wadium_deadline": "2026-11-24",
@@ -441,7 +441,7 @@
           "round": 1,
           "kind": "uzytkowy",
           "starting_price_pln": 137440,
-          "outcome": "active",
+          "outcome": "archived",
           "area_m2": 41.14,
           "detail_url": "https://zgm-gliwice.pl/al-w-korfantego-17-i-19-10-2026-r/",
           "wadium_deadline": "2026-10-13",
@@ -465,7 +465,7 @@
           "round_source": "explicit",
           "kind": "mieszkalny",
           "starting_price_pln": 169500,
-          "outcome": "active",
+          "outcome": "archived",
           "area_m2": 34.86,
           "detail_url": "https://bip.gliwice.eu/sprzedaz-przetarg-30112026-ul-krolowej-jadwigi-418-ul-wincentego-styczynskiego-1413-ul-mewy-39-ul-ks-marcina-strzody-38-lokale-mieszkalne-al-wojciecha-korfantego-17i-ul-zwyciestwa-349a-lokale-uzytkowe",
           "wadium_deadline": null,
@@ -6370,7 +6370,7 @@
           "round_source": "explicit",
           "kind": "uzytkowy",
           "starting_price_pln": 80910,
-          "outcome": "active",
+          "outcome": "archived",
           "area_m2": 18.06,
           "detail_url": "https://bip.gliwice.eu/sprzedaz-przetarg-30112026-ul-krolowej-jadwigi-418-ul-wincentego-styczynskiego-1413-ul-mewy-39-ul-ks-marcina-strzody-38-lokale-mieszkalne-al-wojciecha-korfantego-17i-ul-zwyciestwa-349a-lokale-uzytkowe",
           "wadium_deadline": null,
@@ -6438,9 +6438,9 @@
           "final_price_pln": null,
           "source_pdf": "https://zgm-gliwice.pl/wp-content/uploads/2026/09/07.09.2026-wyniki-przetargow.pdf",
           "notes": [],
+          "area_m2": 62.64,
           "round_source": "inferred",
           "detail_url": "https://zgm-gliwice.pl/wielkiej-niedzwiedzicy-11-9-07-09-2026-r/",
-          "area_m2": 62.64,
           "bip_url": "https://bip.gliwice.eu/sprzedaz-przetarg-7092026-ul-ignacego-daszynskiego-6510-ul-zwyciestwa-116c-ul-karola-libelta-101-ul-wielkiej-niedzwiedzicy-119-lokale-mieszkalne"
         },
         {
@@ -6452,6 +6452,19 @@
           "outcome": "archived",
           "area_m2": 62.64,
           "detail_url": "https://bip.gliwice.eu/sprzedaz-przetarg-9112026-ul-derkacza-28-ul-lipcowa-921-ul-wielkiej-niedzwiedzicy-119-ul-zwyciestwa-116c-lokale-mieszkalne",
+          "wadium_deadline": null,
+          "viewing_date": null,
+          "source": "bip"
+        },
+        {
+          "date": "2027-01-04",
+          "round": 3,
+          "round_source": "explicit",
+          "kind": "mieszkalny",
+          "starting_price_pln": 321760,
+          "outcome": "active",
+          "area_m2": 62.64,
+          "detail_url": "https://bip.gliwice.eu/sprzedaz-przetarg-4012027-r-ul-derkacza-28-ul-lipcowa-921-ul-wielkiej-niedzwiedzicy-119-ul-mikolowska-202-ul-mikolowska-2014-lokale-mieszkalne",
           "wadium_deadline": null,
           "viewing_date": null,
           "source": "bip"
@@ -6531,9 +6544,9 @@
           "final_price_pln": null,
           "source_pdf": "https://zgm-gliwice.pl/wp-content/uploads/2026/10/19.10.2026-wyniki-przetargow.pdf",
           "notes": [],
-          "area_m2": 28,
           "round_source": "inferred",
           "detail_url": "https://bip.gliwice.eu/sprzedaz-przetarg-19102026-ul-ks-marcina-strzody-38-ul-zygmunta-starego-294-ul-mewy-39-lokale-mieszkalne-ul-paulinska-51-ul-krolowej-jadwigi-89-al-wojciecha-korfantego-17i-lokale-uzytkowe-ul-kozielska-13-garaz-nr-1",
+          "area_m2": 28,
           "bip_url": "https://bip.gliwice.eu/sprzedaz-przetarg-19102026-ul-ks-marcina-strzody-38-ul-zygmunta-starego-294-ul-mewy-39-lokale-mieszkalne-ul-paulinska-51-ul-krolowej-jadwigi-89-al-wojciecha-korfantego-17i-lokale-uzytkowe-ul-kozielska-13-garaz-nr-1"
         },
         {
@@ -6542,7 +6555,7 @@
           "round_source": "explicit",
           "kind": "mieszkalny",
           "starting_price_pln": 184230,
-          "outcome": "active",
+          "outcome": "archived",
           "area_m2": 28,
           "detail_url": "https://bip.gliwice.eu/sprzedaz-przetarg-30112026-ul-krolowej-jadwigi-418-ul-wincentego-styczynskiego-1413-ul-mewy-39-ul-ks-marcina-strzody-38-lokale-mieszkalne-al-wojciecha-korfantego-17i-ul-zwyciestwa-349a-lokale-uzytkowe",
           "wadium_deadline": null,
@@ -6696,6 +6709,19 @@
           "source": "bip"
         },
         {
+          "date": "2027-01-04",
+          "round": 2,
+          "round_source": "explicit",
+          "kind": "mieszkalny",
+          "starting_price_pln": 191430,
+          "outcome": "active",
+          "area_m2": 36.09,
+          "detail_url": "https://bip.gliwice.eu/sprzedaz-przetarg-4012027-r-ul-derkacza-28-ul-lipcowa-921-ul-wielkiej-niedzwiedzicy-119-ul-mikolowska-202-ul-mikolowska-2014-lokale-mieszkalne",
+          "wadium_deadline": null,
+          "viewing_date": null,
+          "source": "bip"
+        },
+        {
           "date": null,
           "round": null,
           "kind": "unknown",
@@ -6723,6 +6749,19 @@
           "outcome": "archived",
           "area_m2": 36.87,
           "detail_url": "https://bip.gliwice.eu/sprzedaz-przetarg-9112026-ul-derkacza-28-ul-lipcowa-921-ul-wielkiej-niedzwiedzicy-119-ul-zwyciestwa-116c-lokale-mieszkalne",
+          "wadium_deadline": null,
+          "viewing_date": null,
+          "source": "bip"
+        },
+        {
+          "date": "2027-01-04",
+          "round": 2,
+          "round_source": "explicit",
+          "kind": "mieszkalny",
+          "starting_price_pln": 215190,
+          "outcome": "active",
+          "area_m2": 36.87,
+          "detail_url": "https://bip.gliwice.eu/sprzedaz-przetarg-4012027-r-ul-derkacza-28-ul-lipcowa-921-ul-wielkiej-niedzwiedzicy-119-ul-mikolowska-202-ul-mikolowska-2014-lokale-mieszkalne",
           "wadium_deadline": null,
           "viewing_date": null,
           "source": "bip"
@@ -6878,16 +6917,43 @@
       "street_norm": "zawiszy czarnego",
       "building": "4",
       "apt": "3",
-      "kind": "unknown",
+      "kind": "mieszkalny",
       "listings": [
+        {
+          "date": "2027-02-01",
+          "round": 1,
+          "round_source": "explicit",
+          "kind": "mieszkalny",
+          "starting_price_pln": 785200,
+          "outcome": "active",
+          "area_m2": 151.44,
+          "detail_url": "https://bip.gliwice.eu/sprzedaz-przetarg-1022027-r-ul-zawiszy-czarnego-43-lokal-mieszkalny",
+          "wadium_deadline": null,
+          "viewing_date": null,
+          "source": "bip"
+        },
+        {
+          "date": "2027-02-15",
+          "round": 2,
+          "kind": "mieszkalny",
+          "starting_price_pln": 785200,
+          "outcome": "active",
+          "area_m2": 151.44,
+          "detail_url": "https://zgm-gliwice.pl/zawiszy-czarnego-4-3-1-02-2027-r/",
+          "wadium_deadline": "2027-02-09",
+          "viewing_date": "2027-01-12",
+          "round_source": "inferred"
+        },
         {
           "date": null,
           "round": null,
           "kind": "unknown",
           "outcome": "announced",
-          "wykaz_no": "ZGM/DS/222/2026"
+          "wykaz_no": "ZGM/DS/222/2026",
+          "area_m2": 151.44
         }
-      ]
+      ],
+      "area_m2": 151.44
     },
     {
       "key": "mikolowska|20|14",
@@ -6895,8 +6961,21 @@
       "street_norm": "mikolowska",
       "building": "20",
       "apt": "14",
-      "kind": "unknown",
+      "kind": "mieszkalny",
       "listings": [
+        {
+          "date": "2027-01-04",
+          "round": 1,
+          "round_source": "explicit",
+          "kind": "mieszkalny",
+          "starting_price_pln": 179700,
+          "outcome": "active",
+          "area_m2": 33.18,
+          "detail_url": "https://bip.gliwice.eu/sprzedaz-przetarg-4012027-r-ul-derkacza-28-ul-lipcowa-921-ul-wielkiej-niedzwiedzicy-119-ul-mikolowska-202-ul-mikolowska-2014-lokale-mieszkalne",
+          "wadium_deadline": null,
+          "viewing_date": null,
+          "source": "bip"
+        },
         {
           "date": null,
           "round": null,
@@ -6904,7 +6983,8 @@
           "outcome": "announced",
           "wykaz_no": "ZGM/DS/186/2026"
         }
-      ]
+      ],
+      "area_m2": 33.18
     },
     {
       "key": "mikolowska|20|2",
@@ -6912,8 +6992,21 @@
       "street_norm": "mikolowska",
       "building": "20",
       "apt": "2",
-      "kind": "unknown",
+      "kind": "mieszkalny",
       "listings": [
+        {
+          "date": "2027-01-04",
+          "round": 1,
+          "round_source": "explicit",
+          "kind": "mieszkalny",
+          "starting_price_pln": 149800,
+          "outcome": "active",
+          "area_m2": 27.16,
+          "detail_url": "https://bip.gliwice.eu/sprzedaz-przetarg-4012027-r-ul-derkacza-28-ul-lipcowa-921-ul-wielkiej-niedzwiedzicy-119-ul-mikolowska-202-ul-mikolowska-2014-lokale-mieszkalne",
+          "wadium_deadline": null,
+          "viewing_date": null,
+          "source": "bip"
+        },
         {
           "date": null,
           "round": null,
@@ -6921,7 +7014,8 @@
           "outcome": "announced",
           "wykaz_no": "ZGM/DS/188/2026"
         }
-      ]
+      ],
+      "area_m2": 27.16
     },
     {
       "key": "dunikowskiego|16|I",
