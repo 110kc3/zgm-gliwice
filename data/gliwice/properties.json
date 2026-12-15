@@ -77,7 +77,7 @@
           "round_source": "explicit",
           "kind": "mieszkalny",
           "starting_price_pln": 619360,
-          "outcome": "active",
+          "outcome": "archived",
           "area_m2": 134.17,
           "detail_url": "https://bip.gliwice.eu/sprzedaz-przetarg-7122026-al-przyjazni-95-lokal-mieszkalny",
           "wadium_deadline": null,
@@ -115,7 +115,7 @@
           "round_source": "explicit",
           "kind": "mieszkalny",
           "starting_price_pln": 181710,
-          "outcome": "active",
+          "outcome": "archived",
           "area_m2": 43.54,
           "detail_url": "https://bip.gliwice.eu/sprzedaz-przetarg-7122026-ul-rozy-luksemburg-154-ul-ksiecia-ziemowita-89-ul-jozefa-uszczyka-1011-lokale-mieszkalne-ul-paulinska-51-lokal-uzytkowy-ul-kozielska-13-garaz-nr-1",
           "wadium_deadline": null,
@@ -139,7 +139,7 @@
           "round_source": "explicit",
           "kind": "mieszkalny",
           "starting_price_pln": 285660,
-          "outcome": "active",
+          "outcome": "archived",
           "area_m2": 48.57,
           "detail_url": "https://bip.gliwice.eu/sprzedaz-przetarg-7122026-ul-rozy-luksemburg-154-ul-ksiecia-ziemowita-89-ul-jozefa-uszczyka-1011-lokale-mieszkalne-ul-paulinska-51-lokal-uzytkowy-ul-kozielska-13-garaz-nr-1",
           "wadium_deadline": null,
@@ -200,7 +200,7 @@
           "round_source": "explicit",
           "kind": "garaz",
           "starting_price_pln": 29880,
-          "outcome": "active",
+          "outcome": "archived",
           "area_m2": 16.92,
           "detail_url": "https://bip.gliwice.eu/sprzedaz-przetarg-7122026-ul-rozy-luksemburg-154-ul-ksiecia-ziemowita-89-ul-jozefa-uszczyka-1011-lokale-mieszkalne-ul-paulinska-51-lokal-uzytkowy-ul-kozielska-13-garaz-nr-1",
           "wadium_deadline": null,
@@ -392,15 +392,16 @@
         {
           "date": "2026-11-30",
           "round": 2,
-          "round_source": "explicit",
           "kind": "mieszkalny",
           "starting_price_pln": 313290,
-          "outcome": "archived",
-          "area_m2": 56.61,
+          "outcome": "unsold",
+          "unsold_reason": "no_deposits",
+          "final_price_pln": null,
+          "source_pdf": "https://zgm-gliwice.pl/wp-content/uploads/2026/12/30.11.2026-r.-wyniki-przetargow.pdf",
+          "notes": [],
+          "round_source": "inferred",
           "detail_url": "https://bip.gliwice.eu/sprzedaz-przetarg-30112026-ul-krolowej-jadwigi-418-ul-wincentego-styczynskiego-1413-ul-mewy-39-ul-ks-marcina-strzody-38-lokale-mieszkalne-al-wojciecha-korfantego-17i-ul-zwyciestwa-349a-lokale-uzytkowe",
-          "wadium_deadline": null,
-          "viewing_date": null,
-          "source": "bip"
+          "area_m2": 56.61
         }
       ],
       "area_m2": 56.61
@@ -462,18 +463,113 @@
         {
           "date": "2026-11-30",
           "round": 1,
-          "round_source": "explicit",
           "kind": "mieszkalny",
           "starting_price_pln": 169500,
-          "outcome": "archived",
-          "area_m2": 34.86,
+          "outcome": "unsold",
+          "unsold_reason": "no_deposits",
+          "final_price_pln": null,
+          "source_pdf": "https://zgm-gliwice.pl/wp-content/uploads/2026/12/30.11.2026-r.-wyniki-przetargow.pdf",
+          "notes": [],
+          "round_source": "inferred",
           "detail_url": "https://bip.gliwice.eu/sprzedaz-przetarg-30112026-ul-krolowej-jadwigi-418-ul-wincentego-styczynskiego-1413-ul-mewy-39-ul-ks-marcina-strzody-38-lokale-mieszkalne-al-wojciecha-korfantego-17i-ul-zwyciestwa-349a-lokale-uzytkowe",
-          "wadium_deadline": null,
-          "viewing_date": null,
-          "source": "bip"
+          "area_m2": 34.86
         }
       ],
       "area_m2": 34.86
+    },
+    {
+      "key": "wojciecha korfantego|17|I",
+      "street": "Wojciecha Korfantego",
+      "street_norm": "wojciecha korfantego",
+      "building": "17",
+      "apt": "I",
+      "kind": "uzytkowy",
+      "listings": [
+        {
+          "date": "2026-08-17",
+          "round": 1,
+          "kind": "uzytkowy",
+          "starting_price_pln": 171800,
+          "outcome": "unsold",
+          "unsold_reason": "no_deposits",
+          "final_price_pln": null,
+          "source_pdf": "https://zgm-gliwice.pl/wp-content/uploads/2026/08/17.08.2026-r.-wyniki-przetargow.pdf",
+          "notes": [],
+          "area_m2": 41.14,
+          "round_source": "inferred"
+        },
+        {
+          "date": "2026-10-19",
+          "round": 2,
+          "kind": "uzytkowy",
+          "starting_price_pln": 154620,
+          "outcome": "unsold",
+          "unsold_reason": "no_deposits",
+          "final_price_pln": null,
+          "source_pdf": "https://zgm-gliwice.pl/wp-content/uploads/2026/10/19.10.2026-wyniki-przetargow.pdf",
+          "notes": [],
+          "area_m2": 41.14,
+          "round_source": "inferred"
+        },
+        {
+          "date": "2026-11-30",
+          "round": 3,
+          "kind": "uzytkowy",
+          "starting_price_pln": 137440,
+          "outcome": "unsold",
+          "unsold_reason": "no_deposits",
+          "final_price_pln": null,
+          "source_pdf": "https://zgm-gliwice.pl/wp-content/uploads/2026/12/30.11.2026-r.-wyniki-przetargow.pdf",
+          "notes": [],
+          "area_m2": 41.14,
+          "round_source": "inferred"
+        }
+      ],
+      "area_m2": 41.14
+    },
+    {
+      "key": "wincentego styczynskiego|14|",
+      "street": "Wincentego Styczyńskiego",
+      "street_norm": "wincentego styczynskiego",
+      "building": "14",
+      "apt": null,
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2026-11-30",
+          "round": 3,
+          "round_source": "explicit",
+          "kind": "mieszkalny",
+          "starting_price_pln": 189360,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 191260,
+          "source_pdf": "https://zgm-gliwice.pl/wp-content/uploads/2026/12/30.11.2026-r.-wyniki-przetargow.pdf",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "key": "mewy|3|",
+      "street": "Mewy",
+      "street_norm": "mewy",
+      "building": "3",
+      "apt": null,
+      "kind": "mieszkalny",
+      "listings": [
+        {
+          "date": "2026-11-30",
+          "round": 2,
+          "round_source": "explicit",
+          "kind": "mieszkalny",
+          "starting_price_pln": 184230,
+          "outcome": "sold",
+          "unsold_reason": null,
+          "final_price_pln": 187930,
+          "source_pdf": "https://zgm-gliwice.pl/wp-content/uploads/2026/12/30.11.2026-r.-wyniki-przetargow.pdf",
+          "notes": []
+        }
+      ]
     },
     {
       "key": "zwyciestwa|11|6C",
@@ -693,43 +789,6 @@
           "detail_url": "https://zgm-gliwice.pl/al-w-korfantego-17-i-19-10-2026-r/",
           "wadium_deadline": "2026-10-13",
           "viewing_date": "2026-10-05",
-          "round_source": "inferred"
-        }
-      ],
-      "area_m2": 41.14
-    },
-    {
-      "key": "wojciecha korfantego|17|I",
-      "street": "Wojciecha Korfantego",
-      "street_norm": "wojciecha korfantego",
-      "building": "17",
-      "apt": "I",
-      "kind": "uzytkowy",
-      "listings": [
-        {
-          "date": "2026-08-17",
-          "round": 1,
-          "kind": "uzytkowy",
-          "starting_price_pln": 171800,
-          "outcome": "unsold",
-          "unsold_reason": "no_deposits",
-          "final_price_pln": null,
-          "source_pdf": "https://zgm-gliwice.pl/wp-content/uploads/2026/08/17.08.2026-r.-wyniki-przetargow.pdf",
-          "notes": [],
-          "area_m2": 41.14,
-          "round_source": "inferred"
-        },
-        {
-          "date": "2026-10-19",
-          "round": 2,
-          "kind": "uzytkowy",
-          "starting_price_pln": 154620,
-          "outcome": "unsold",
-          "unsold_reason": "no_deposits",
-          "final_price_pln": null,
-          "source_pdf": "https://zgm-gliwice.pl/wp-content/uploads/2026/10/19.10.2026-wyniki-przetargow.pdf",
-          "notes": [],
-          "area_m2": 41.14,
           "round_source": "inferred"
         }
       ],
@@ -6367,15 +6426,16 @@
         {
           "date": "2026-11-30",
           "round": 3,
-          "round_source": "explicit",
           "kind": "uzytkowy",
           "starting_price_pln": 80910,
-          "outcome": "archived",
+          "outcome": "unsold",
+          "unsold_reason": "no_deposits",
+          "final_price_pln": null,
+          "source_pdf": "https://zgm-gliwice.pl/wp-content/uploads/2026/12/30.11.2026-r.-wyniki-przetargow.pdf",
+          "notes": [],
           "area_m2": 18.06,
+          "round_source": "inferred",
           "detail_url": "https://bip.gliwice.eu/sprzedaz-przetarg-30112026-ul-krolowej-jadwigi-418-ul-wincentego-styczynskiego-1413-ul-mewy-39-ul-ks-marcina-strzody-38-lokale-mieszkalne-al-wojciecha-korfantego-17i-ul-zwyciestwa-349a-lokale-uzytkowe",
-          "wadium_deadline": null,
-          "viewing_date": null,
-          "source": "bip",
           "bip_url": "https://bip.gliwice.eu/sprzedaz-przetarg-30112026-ul-krolowej-jadwigi-418-ul-wincentego-styczynskiego-1413-ul-mewy-39-ul-ks-marcina-strzody-38-lokale-mieszkalne-al-wojciecha-korfantego-17i-ul-zwyciestwa-349a-lokale-uzytkowe"
         },
         {
@@ -6592,9 +6652,9 @@
           "final_price_pln": null,
           "source_pdf": "https://zgm-gliwice.pl/wp-content/uploads/2026/10/19.10.2026-wyniki-przetargow.pdf",
           "notes": [],
-          "area_m2": 15.62,
           "round_source": "inferred",
           "detail_url": "https://zgm-gliwice.pl/paulinska-5-1-19-10-2026-r/",
+          "area_m2": 15.62,
           "bip_url": "https://bip.gliwice.eu/sprzedaz-przetarg-19102026-ul-ks-marcina-strzody-38-ul-zygmunta-starego-294-ul-mewy-39-lokale-mieszkalne-ul-paulinska-51-ul-krolowej-jadwigi-89-al-wojciecha-korfantego-17i-lokale-uzytkowe-ul-kozielska-13-garaz-nr-1"
         },
         {
@@ -6603,7 +6663,7 @@
           "round_source": "explicit",
           "kind": "uzytkowy",
           "starting_price_pln": 52020,
-          "outcome": "active",
+          "outcome": "archived",
           "area_m2": 15.62,
           "detail_url": "https://bip.gliwice.eu/sprzedaz-przetarg-7122026-ul-rozy-luksemburg-154-ul-ksiecia-ziemowita-89-ul-jozefa-uszczyka-1011-lokale-mieszkalne-ul-paulinska-51-lokal-uzytkowy-ul-kozielska-13-garaz-nr-1",
           "wadium_deadline": null,
@@ -6825,7 +6885,7 @@
           "round_source": "explicit",
           "kind": "mieszkalny",
           "starting_price_pln": 333900,
-          "outcome": "active",
+          "outcome": "archived",
           "area_m2": 58.4,
           "detail_url": "https://bip.gliwice.eu/sprzedaz-przetarg-7122026-ul-rozy-luksemburg-154-ul-ksiecia-ziemowita-89-ul-jozefa-uszczyka-1011-lokale-mieszkalne-ul-paulinska-51-lokal-uzytkowy-ul-kozielska-13-garaz-nr-1",
           "wadium_deadline": null,
@@ -6934,7 +6994,8 @@
         },
         {
           "date": "2027-02-15",
-          "round": 2,
+          "round": 1,
+          "round_source": "explicit",
           "kind": "mieszkalny",
           "starting_price_pln": 785200,
           "outcome": "active",
@@ -6942,7 +7003,7 @@
           "detail_url": "https://zgm-gliwice.pl/zawiszy-czarnego-4-3-1-02-2027-r/",
           "wadium_deadline": "2027-02-09",
           "viewing_date": "2027-01-12",
-          "round_source": "inferred"
+          "bip_url": "https://bip.gliwice.eu/sprzedaz-przetarg-15022027-r-ul-zawiszy-czarnego-43-lokal-mieszkalny"
         },
         {
           "date": null,

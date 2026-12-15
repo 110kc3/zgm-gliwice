@@ -17,10 +17,11 @@
       "area_m2": 151.44,
       "starting_price_pln": 785200,
       "detail_url": "https://zgm-gliwice.pl/zawiszy-czarnego-4-3-1-02-2027-r/",
+      "bip_url": "https://bip.gliwice.eu/sprzedaz-przetarg-15022027-r-ul-zawiszy-czarnego-43-lokal-mieszkalny",
+      "round": 1,
+      "round_source": "explicit",
       "wadium_deadline": "2027-02-09",
-      "viewing_date": "2027-01-12",
-      "round": 2,
-      "round_source": "inferred"
+      "viewing_date": "2027-01-12"
     },
     {
       "kind": "uzytkowy",
@@ -161,126 +162,6 @@
       "source": "bip",
       "wadium_deadline": null,
       "viewing_date": null
-    },
-    {
-      "kind": "garaz",
-      "address_raw": "Kozielskiej 13 garaż nr 1",
-      "address": {
-        "street": "Kozielskiej",
-        "street_norm": "kozielskiej",
-        "building": "13",
-        "apt": "garaz-1",
-        "key": "kozielskiej|13|garaz-1",
-        "warning": null
-      },
-      "auction_date": "2026-12-07",
-      "area_m2": 16.92,
-      "starting_price_pln": 29880,
-      "round": 5,
-      "detail_url": "https://bip.gliwice.eu/sprzedaz-przetarg-7122026-ul-rozy-luksemburg-154-ul-ksiecia-ziemowita-89-ul-jozefa-uszczyka-1011-lokale-mieszkalne-ul-paulinska-51-lokal-uzytkowy-ul-kozielska-13-garaz-nr-1",
-      "source": "bip",
-      "wadium_deadline": null,
-      "viewing_date": null
-    },
-    {
-      "kind": "mieszkalny",
-      "address_raw": "Róży Luksemburg 15/4",
-      "address": {
-        "street": "Róży Luksemburg",
-        "street_norm": "rozy luksemburg",
-        "building": "15",
-        "apt": "4",
-        "key": "rozy luksemburg|15|4",
-        "warning": null
-      },
-      "auction_date": "2026-12-07",
-      "area_m2": 58.4,
-      "starting_price_pln": 333900,
-      "round": 1,
-      "detail_url": "https://bip.gliwice.eu/sprzedaz-przetarg-7122026-ul-rozy-luksemburg-154-ul-ksiecia-ziemowita-89-ul-jozefa-uszczyka-1011-lokale-mieszkalne-ul-paulinska-51-lokal-uzytkowy-ul-kozielska-13-garaz-nr-1",
-      "source": "bip",
-      "wadium_deadline": null,
-      "viewing_date": null
-    },
-    {
-      "kind": "mieszkalny",
-      "address_raw": "Księcia Ziemowita 8/9",
-      "address": {
-        "street": "Księcia Ziemowita",
-        "street_norm": "ksiecia ziemowita",
-        "building": "8",
-        "apt": "9",
-        "key": "ksiecia ziemowita|8|9",
-        "warning": null
-      },
-      "auction_date": "2026-12-07",
-      "area_m2": 48.57,
-      "starting_price_pln": 285660,
-      "round": 2,
-      "detail_url": "https://bip.gliwice.eu/sprzedaz-przetarg-7122026-ul-rozy-luksemburg-154-ul-ksiecia-ziemowita-89-ul-jozefa-uszczyka-1011-lokale-mieszkalne-ul-paulinska-51-lokal-uzytkowy-ul-kozielska-13-garaz-nr-1",
-      "source": "bip",
-      "wadium_deadline": null,
-      "viewing_date": null
-    },
-    {
-      "kind": "mieszkalny",
-      "address_raw": "Józefa Uszczyka 10/11",
-      "address": {
-        "street": "Józefa Uszczyka",
-        "street_norm": "jozefa uszczyka",
-        "building": "10",
-        "apt": "11",
-        "key": "jozefa uszczyka|10|11",
-        "warning": null
-      },
-      "auction_date": "2026-12-07",
-      "area_m2": 43.54,
-      "starting_price_pln": 181710,
-      "round": 2,
-      "detail_url": "https://bip.gliwice.eu/sprzedaz-przetarg-7122026-ul-rozy-luksemburg-154-ul-ksiecia-ziemowita-89-ul-jozefa-uszczyka-1011-lokale-mieszkalne-ul-paulinska-51-lokal-uzytkowy-ul-kozielska-13-garaz-nr-1",
-      "source": "bip",
-      "wadium_deadline": null,
-      "viewing_date": null
-    },
-    {
-      "kind": "uzytkowy",
-      "address_raw": "Paulińskiej 5/1",
-      "address": {
-        "street": "Paulińskiej",
-        "street_norm": "paulinskiej",
-        "building": "5",
-        "apt": "1",
-        "key": "paulinskiej|5|1",
-        "warning": null
-      },
-      "auction_date": "2026-12-07",
-      "area_m2": 15.62,
-      "starting_price_pln": 52020,
-      "round": 2,
-      "detail_url": "https://bip.gliwice.eu/sprzedaz-przetarg-7122026-ul-rozy-luksemburg-154-ul-ksiecia-ziemowita-89-ul-jozefa-uszczyka-1011-lokale-mieszkalne-ul-paulinska-51-lokal-uzytkowy-ul-kozielska-13-garaz-nr-1",
-      "source": "bip",
-      "wadium_deadline": null,
-      "viewing_date": null
-    },
-    {
-      "kind": "mieszkalny",
-      "address_raw": "PRZYJAŹNI 9/5",
-      "address": {
-        "street": "PRZYJAŹNI",
-        "street_norm": "przyjazni",
-        "building": "9",
-        "apt": "5",
-        "key": "przyjazni|9|5",
-        "warning": null
-      },
-      "auction_date": "2026-12-07",
-      "area_m2": 134.17,
-      "starting_price_pln": 619360,
-      "round": 4,
-      "detail_url": "https://bip.gliwice.eu/sprzedaz-przetarg-7122026-al-przyjazni-95-lokal-mieszkalny",
-      "source": "bip",
-      "wadium_deadline": null,
-      "viewing_date": null
     }
   ],
   "wykaz": [
@@ -345,32 +226,6 @@
         "building": "18",
         "apt": "11",
         "key": "mikolowska|18|11",
-        "warning": null
-      },
-      "published_date": null
-    },
-    {
-      "wykaz_no": "ZGM/DS/243/2026",
-      "address_raw": "Kossaka 10/3",
-      "address": {
-        "street": "Kossaka",
-        "street_norm": "kossaka",
-        "building": "10",
-        "apt": "3",
-        "key": "kossaka|10|3",
-        "warning": null
-      },
-      "published_date": null
-    },
-    {
-      "wykaz_no": "ZGM/DS/241/2026",
-      "address_raw": "Grottgera 19A/5",
-      "address": {
-        "street": "Grottgera",
-        "street_norm": "grottgera",
-        "building": "19A",
-        "apt": "5",
-        "key": "grottgera|19A|5",
         "warning": null
       },
       "published_date": null
