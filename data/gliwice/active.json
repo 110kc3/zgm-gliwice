@@ -39,9 +39,7 @@
       "starting_price_pln": 4258300,
       "detail_url": "https://zgm-gliwice.pl/prymasa-stefana-wyszynskiego-14d-v-14-12-2026-r/",
       "wadium_deadline": "2026-12-08",
-      "viewing_date": "2026-10-27",
-      "round": 1,
-      "round_source": "inferred"
+      "viewing_date": "2026-10-27"
     },
     {
       "kind": "mieszkalny",
@@ -200,32 +198,6 @@
         "building": "16",
         "apt": "I",
         "key": "dunikowskiego|16|I",
-        "warning": null
-      },
-      "published_date": null
-    },
-    {
-      "wykaz_no": "ZGM/DS/158/2026",
-      "address_raw": "Błogosławionego Czesława 5/9",
-      "address": {
-        "street": "Błogosławionego Czesława",
-        "street_norm": "blogoslawionego czeslawa",
-        "building": "5",
-        "apt": "9",
-        "key": "blogoslawionego czeslawa|5|9",
-        "warning": null
-      },
-      "published_date": null
-    },
-    {
-      "wykaz_no": "ZGM/DS/253/2026",
-      "address_raw": "Mikołowska 18/11",
-      "address": {
-        "street": "Mikołowska",
-        "street_norm": "mikolowska",
-        "building": "18",
-        "apt": "11",
-        "key": "mikolowska|18|11",
         "warning": null
       },
       "published_date": null
