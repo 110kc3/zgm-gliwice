@@ -44,6 +44,21 @@
     await chrome.storage.local.set({ [STORAGE_KEY]: all });
   }
 
+  async function migrateAliases(properties) {
+    const all = await getAll();
+    let changed = false;
+    for (const property of properties || []) {
+      for (const oldKey of property.legacy_keys || []) {
+        const entry = all[oldKey];
+        if (!entry || oldKey === property.key) continue;
+        all[property.key] ??= entry;
+        delete all[oldKey];
+        changed = true;
+      }
+    }
+    if (changed) await chrome.storage.local.set({ [STORAGE_KEY]: all });
+  }
+
   function onChange(fn) {
     listeners.add(fn);
     return () => listeners.delete(fn);
@@ -58,7 +73,7 @@
     });
   } catch {}
 
-  const api = { getAll, isWatched, watch, unwatch, markSeenActive, onChange };
+  const api = { getAll, isWatched, watch, unwatch, markSeenActive, migrateAliases, onChange };
   if (typeof window !== 'undefined') window.ZGM_WATCH = api;
   if (typeof globalThis !== 'undefined') globalThis.ZGM_WATCH = api;
 })();

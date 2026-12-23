@@ -11,7 +11,7 @@ A Chrome extension (Manifest V3) that injects auction price history and relistin
 
 ```bash
 # Run unit tests
-node --test test/normalize.test.mjs
+node --test test/*.test.mjs
 
 # Sync latest municipal auction data
 node scripts/sync-from-przetargimiejskie.mjs

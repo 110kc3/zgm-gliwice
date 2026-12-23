@@ -31,7 +31,7 @@ jobs:
           node-version: '20'
 
       - name: Run unit tests
-        run: node --test test/normalize.test.mjs
+        run: node --test test/*.test.mjs
 
       - name: Sync Gliwice data from przetargimiejskie
         run: node scripts/sync-from-przetargimiejskie.mjs

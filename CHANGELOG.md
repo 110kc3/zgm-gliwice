@@ -1,5 +1,17 @@
 # Changelog
 
+## v2.0.1 — 2026-12-23
+
+- When GitHub cannot be reached, the extension keeps the last downloaded data
+  instead of saving an empty dataset for six hours. The check of starred
+  properties is skipped, so a failed download no longer clears what was already
+  announced and does not cause repeated alerts.
+- Alerts also arrive when the browser is restarted often. A browser start no
+  longer resets the four-hour timer, and it runs a check at once when the last
+  completed check is more than four hours old.
+- Stars follow a property whose address was corrected in the shared data
+  (`legacy_keys`).
+
 ## v2.0.0 — 2026-06-09
 
 Major rework. ZGM Gliwice is now a thin, Gliwice-only consumer of the

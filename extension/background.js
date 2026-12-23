@@ -8,6 +8,7 @@ const RAW = (city) =>
 const TTL_MS = 6 * 60 * 60 * 1000;
 const ALARM_NAME = 'zgm-watchlist-check';
 const ALARM_INTERVAL_MIN = 240;
+const LAST_CHECK_KEY = 'watchlist:last_check_at';
 
 const CACHE_SCHEMA = 2;
 const KEYS = {
@@ -40,6 +41,7 @@ function namespaceProperties(properties, city) {
   for (const p of properties) {
     p.key = nsKey(city, p.key);
     p.city = city;
+    if (p.legacy_keys) p.legacy_keys = p.legacy_keys.map((key) => nsKey(city, key));
   }
   return properties;
 }
@@ -128,9 +130,15 @@ async function fetchCity(city) {
   }
 }
 
-async function getOrFetch(force = false) {
+function holdsEveryCity(cached) {
+  const loadedCities = cached?.data?.meta?.per_city || {};
+  return CITIES.every((city) => city in loadedCities);
+}
+
+async function getOrFetch(force = false, { requireFresh = false } = {}) {
   const now = Date.now();
-  const cached = await loadFromCache(KEYS.merged);
+  const stored = await loadFromCache(KEYS.merged);
+  const cached = holdsEveryCity(stored) ? stored : null;
   if (!force && cached && now - cached.fetched_at < TTL_MS) {
     return {
       properties: cached.data.properties,
@@ -140,7 +148,12 @@ async function getOrFetch(force = false) {
     };
   }
   const cityPayloads = (await Promise.all(CITIES.map((c) => fetchCity(c)))).filter(Boolean);
+  if (cityPayloads.length < CITIES.length) {
+    if (cached && !requireFresh) return { ...cached.data, fetched_at: cached.fetched_at };
+    throw new Error('Auction data is unavailable');
+  }
   const merged = mergeCityPayloads(cityPayloads);
+  await ZGM_WATCH.migrateAliases(merged.properties.properties);
   const fetched_at = Date.now();
   await saveToCache(KEYS.merged, { data: merged, fetched_at });
   return { ...merged, fetched_at };
@@ -210,11 +223,18 @@ async function notifyNewListing(key, entry, listing) {
   });
 }
 
-async function runWatchlistCheck() {
+let runningCheck = null;
+
+function runWatchlistCheck() {
+  runningCheck ??= checkWatchlist().finally(() => { runningCheck = null; });
+  return runningCheck;
+}
+
+async function checkWatchlist() {
   await migrateWatchlistOnce();
   let payload;
   try {
-    payload = await getOrFetch(true);
+    payload = await getOrFetch(true, { requireFresh: true });
   } catch (err) {
     console.warn('[ZGM bg] watchlist check skipped — fetch failed:', err);
     return;
@@ -246,17 +266,36 @@ async function runWatchlistCheck() {
     });
     await ZGM_WATCH.markSeenActive(key, fp);
   }
+  await saveToCache(LAST_CHECK_KEY, Date.now());
 }
 
-chrome.runtime.onInstalled.addListener(() => {
-  chrome.alarms.create(ALARM_NAME, { periodInMinutes: ALARM_INTERVAL_MIN });
-  migrateWatchlistOnce().catch(() => {});
-});
+async function minutesUntilNextCheck() {
+  const lastCheck = await loadFromCache(LAST_CHECK_KEY);
+  if (!lastCheck || lastCheck > Date.now()) return 0;
+  return Math.max(0, ALARM_INTERVAL_MIN - (Date.now() - lastCheck) / 60000);
+}
 
-chrome.runtime.onStartup.addListener(() => {
-  chrome.alarms.create(ALARM_NAME, { periodInMinutes: ALARM_INTERVAL_MIN });
-  migrateWatchlistOnce().catch(() => {});
-});
+async function resumeWatchlistSchedule() {
+  await migrateWatchlistOnce();
+  const waitMinutes = await minutesUntilNextCheck();
+  if (!(await chrome.alarms.get(ALARM_NAME))) {
+    await chrome.alarms.create(ALARM_NAME, {
+      delayInMinutes: waitMinutes || ALARM_INTERVAL_MIN,
+      periodInMinutes: ALARM_INTERVAL_MIN,
+    });
+  }
+  if (!waitMinutes) await runWatchlistCheck();
+}
+
+function resumeWatchlistScheduleSafely() {
+  return resumeWatchlistSchedule().catch((err) =>
+    console.warn('[ZGM bg] watchlist schedule error:', err),
+  );
+}
+
+chrome.runtime.onInstalled.addListener(resumeWatchlistScheduleSafely);
+
+chrome.runtime.onStartup.addListener(resumeWatchlistScheduleSafely);
 
 chrome.alarms.onAlarm.addListener((alarm) => {
   if (alarm.name === ALARM_NAME) {

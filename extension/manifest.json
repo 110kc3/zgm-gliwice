@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "ZGM Gliwice — historia przetargów",
   "short_name": "ZGM history",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Historia przetargów nieruchomości ZGM Gliwice: dawne ceny, zł/m², terminy wadium i oględzin, powiadomienia o aukcjach.",
   "author": "110kc3",
   "icons": {
