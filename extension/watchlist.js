@@ -16,6 +16,15 @@
     return Object.prototype.hasOwnProperty.call(all, key);
   }
 
+  function currentAuction(property) {
+    const active = property?.listings?.find((listing) => listing.outcome === 'active');
+    if (!active) return null;
+    return {
+      auction_date: active.date ?? null,
+      starting_price_pln: active.starting_price_pln ?? null,
+    };
+  }
+
   async function watch(key, meta) {
     const all = await getAll();
     if (all[key]) return;
@@ -25,7 +34,7 @@
       detail_url: meta?.detail_url || null,
       city: meta?.city || null,
       added_at: Date.now(),
-      last_seen_active: null,
+      last_seen_active: meta?.current_auction || null,
     };
     await chrome.storage.local.set({ [STORAGE_KEY]: all });
   }
@@ -73,7 +82,7 @@
     });
   } catch {}
 
-  const api = { getAll, isWatched, watch, unwatch, markSeenActive, migrateAliases, onChange };
+  const api = { currentAuction, getAll, isWatched, watch, unwatch, markSeenActive, migrateAliases, onChange };
   if (typeof window !== 'undefined') window.ZGM_WATCH = api;
   if (typeof globalThis !== 'undefined') globalThis.ZGM_WATCH = api;
 })();

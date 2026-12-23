@@ -19,6 +19,7 @@ const $activeEmpty = document.getElementById('active-empty');
 const $historicalSection = document.getElementById('historical-section');
 
 const t = (k, vars) => window.ZGM_I18N.t(k, vars);
+const { esc, safeHref } = window.ZGM_HTML;
 const nf = new Intl.NumberFormat('pl-PL', { maximumFractionDigits: 0 });
 const fmtPLN = (n) => (n == null ? '—' : nf.format(n) + ' zł');
 const fmtPerM2 = (price, area) =>
@@ -41,7 +42,7 @@ function cityTagHtml(city) {
   const display = label === 'city.' + city
     ? city.charAt(0).toUpperCase() + city.slice(1)
     : label;
-  return `<span class="zgm-city-tag" data-city="${city}">${display}</span> `;
+  return `<span class="zgm-city-tag" data-city="${esc(city)}">${esc(display)}</span> `;
 }
 
 let records = [];
@@ -93,16 +94,16 @@ function wadiumCellHtml(date) {
   const today = new Date();
   const target = new Date(date + 'T00:00:00');
   const daysLeft = Math.ceil((target - today) / (1000 * 60 * 60 * 24));
-  if (daysLeft < 0) return `<span class="zgm-past">${date}</span>`;
-  if (daysLeft <= 7) return `<span class="zgm-urgent" title="${daysLeft}d">${date}</span>`;
-  return date;
+  if (daysLeft < 0) return `<span class="zgm-past">${esc(date)}</span>`;
+  if (daysLeft <= 7) return `<span class="zgm-urgent" title="${daysLeft}d">${esc(date)}</span>`;
+  return esc(date);
 }
 
 function datesCellHtml(a) {
   const rows = [];
-  if (a.auction_date) rows.push(`<span class="zgm-date-label">${t('popup.label.auction')}</span> ${a.auction_date}`);
+  if (a.auction_date) rows.push(`<span class="zgm-date-label">${t('popup.label.auction')}</span> ${esc(a.auction_date)}`);
   if (a.wadium_deadline) rows.push(`<span class="zgm-date-label">${t('popup.label.wadium')}</span> ${wadiumCellHtml(a.wadium_deadline)}`);
-  if (a.viewing_date) rows.push(`<span class="zgm-date-label">${t('popup.label.viewing')}</span> ${a.viewing_date}`);
+  if (a.viewing_date) rows.push(`<span class="zgm-date-label">${t('popup.label.viewing')}</span> ${esc(a.viewing_date)}`);
   return rows.join('<br>');
 }
 
@@ -189,7 +190,7 @@ function populateYears() {
   const allLabel = t('archive.filter.all_years');
   $filterYear.innerHTML =
     `<option value="">${allLabel}</option>` +
-    years.map((y) => `<option value="${y}">${y}</option>`).join('');
+    years.map((y) => `<option value="${esc(y)}">${esc(y)}</option>`).join('');
   $filterYear.value = years.includes(prev) ? prev : '';
 }
 
@@ -276,20 +277,25 @@ function renderTable() {
   $tbody.innerHTML = rows
     .map(
       (r) => `
-      <tr class="zgm-ext-row-${r.outcome}">
-        <td>${r.date || '—'}</td>
-        <td>${cityTagHtml(r.city)}${r.addr_display}</td>
-        <td>${t('kind.' + r.kind)}</td>
-        <td>${roundCell(r.round)}</td>
-        <td>${r.area_m2 ? r.area_m2 + ' m²' : '—'}</td>
+      <tr class="zgm-ext-row-${esc(r.outcome)}">
+        <td>${esc(r.date || '—')}</td>
+        <td>${cityTagHtml(r.city)}${esc(r.addr_display)}</td>
+        <td>${esc(t('kind.' + r.kind))}</td>
+        <td>${esc(roundCell(r.round))}</td>
+        <td>${r.area_m2 ? esc(r.area_m2) + ' m²' : '—'}</td>
         <td>${fmtPLN(r.starting_price_pln)}</td>
         <td>${fmtPLN(r.final_price_pln)}</td>
         <td>${fmtPerM2(r.outcome === 'sold' ? r.final_price_pln : r.starting_price_pln, r.area_m2)}</td>
-        <td>${outcomeLabel(r)}</td>
-        <td>${r.source_pdf ? `<a target="_blank" rel="noopener" href="${r.source_pdf}">PDF</a>` : ''}</td>
+        <td>${esc(outcomeLabel(r))}</td>
+        <td>${pdfLink(r.source_pdf)}</td>
       </tr>`,
     )
     .join('');
+}
+
+function pdfLink(source) {
+  const url = safeHref(source);
+  return url ? `<a target="_blank" rel="noopener" href="${esc(url)}">PDF</a>` : '';
 }
 
 function roundCell(n) {
@@ -349,22 +355,22 @@ function renderActiveTable() {
 
   $activeTbody.innerHTML = items
     .map(({ a, prior, unsold, lastUnsold }) => {
-      const addr = cityTagHtml(a.city) + (a.address_raw || '') + (a.area_m2 ? ` · ${a.area_m2} m²` : '');
+      const addr = cityTagHtml(a.city) + esc(a.address_raw || '') + (a.area_m2 ? ` · ${esc(a.area_m2)} m²` : '');
       const priorCell =
         prior.length === 0
           ? `<span class="zgm-fresh">${t('popup.fresh')}</span>`
           : `<span class="zgm-prior">${t('popup.prior_summary', { n: prior.length, unsold: unsold.length })}</span>`;
       const lastUnsoldCell = lastUnsold
-        ? `${lastUnsold.date} @ ${fmtPLN(lastUnsold.starting_price_pln)}`
+        ? `${esc(lastUnsold.date)} @ ${fmtPLN(lastUnsold.starting_price_pln)}`
         : '—';
       const askM2 = a.area_m2 && a.starting_price_pln
         ? nf.format(Math.round(a.starting_price_pln / a.area_m2)) + ' zł/m²'
         : '—';
       const datesCell = datesCellHtml(a);
       return `
-        <tr data-url="${a.detail_url || ''}">
+        <tr data-url="${esc(safeHref(a.detail_url))}">
           <td>${addr}</td>
-          <td>${t('kind.' + (a.kind || 'unknown'))}</td>
+          <td>${esc(t('kind.' + (a.kind || 'unknown')))}</td>
           <td class="zgm-dates-cell">${datesCell}</td>
           <td>${fmtPLN(a.starting_price_pln)}</td>
           <td>${askM2}</td>

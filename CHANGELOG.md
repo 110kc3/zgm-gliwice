@@ -1,5 +1,14 @@
 # Changelog
 
+## v2.0.2 — 2026-12-23
+
+- Text and links from the data files are escaped before they are shown, and only
+  `http` and `https` links open. A wrong or changed data file cannot add code or
+  markup to the popup, the archive or the panel on zgm-gliwice.pl.
+- A new star no longer causes an alert for the auction that is already open. A
+  star from an older version can still cause one such alert.
+- The data copy from przetargimiejskie now runs every day, not only on Monday.
+
 ## v2.0.1 — 2026-12-23
 
 - When GitHub cannot be reached, the extension keeps the last downloaded data

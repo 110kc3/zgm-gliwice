@@ -10,6 +10,7 @@ const $watchingSection = document.getElementById('watching-section');
 const $watchingTbody = $watchingSection.querySelector('tbody');
 
 const t = (k, vars) => window.ZGM_I18N.t(k, vars);
+const { esc, safeHref } = window.ZGM_HTML;
 const fmtPLN = (n) =>
   n == null ? '—' : new Intl.NumberFormat('pl-PL', { maximumFractionDigits: 0 }).format(n) + ' zł';
 
@@ -29,14 +30,14 @@ function cityTagHtml(city) {
   const display = label === 'city.' + city
     ? city.charAt(0).toUpperCase() + city.slice(1)
     : label;
-  return `<span class="zgm-city-tag" data-city="${city}">${display}</span> `;
+  return `<span class="zgm-city-tag" data-city="${esc(city)}">${esc(display)}</span> `;
 }
 
 function datesCellHtml(a) {
   const rows = [];
-  if (a.auction_date) rows.push(`<span class="zgm-date-label">${t('popup.label.auction')}</span> ${a.auction_date}`);
+  if (a.auction_date) rows.push(`<span class="zgm-date-label">${t('popup.label.auction')}</span> ${esc(a.auction_date)}`);
   if (a.wadium_deadline) rows.push(`<span class="zgm-date-label">${t('popup.label.wadium')}</span> ${wadiumCellHtml(a.wadium_deadline)}`);
-  if (a.viewing_date) rows.push(`<span class="zgm-date-label">${t('popup.label.viewing')}</span> ${a.viewing_date}`);
+  if (a.viewing_date) rows.push(`<span class="zgm-date-label">${t('popup.label.viewing')}</span> ${esc(a.viewing_date)}`);
   return rows.join('<br>');
 }
 
@@ -45,9 +46,9 @@ function wadiumCellHtml(date) {
   const today = new Date();
   const target = new Date(date + 'T00:00:00');
   const daysLeft = Math.ceil((target - today) / (1000 * 60 * 60 * 24));
-  if (daysLeft < 0) return `<span class="zgm-past">${date}</span>`;
-  if (daysLeft <= 7) return `<span class="zgm-urgent" title="${daysLeft}d">${date}</span>`;
-  return date;
+  if (daysLeft < 0) return `<span class="zgm-past">${esc(date)}</span>`;
+  if (daysLeft <= 7) return `<span class="zgm-urgent" title="${daysLeft}d">${esc(date)}</span>`;
+  return esc(date);
 }
 
 function applyStaticI18n() {
@@ -149,25 +150,25 @@ function renderActive() {
   $tbody.innerHTML = items
     .map(({ a, prior, unsold, lastUnsold, key }) => {
       const cityTag = cityTagHtml(a.city || cityFromKey(key));
-      const addr = cityTag + (a.address_raw || '') + (a.area_m2 ? ` · ${a.area_m2} m²` : '');
+      const addr = cityTag + esc(a.address_raw || '') + (a.area_m2 ? ` · ${esc(a.area_m2)} m²` : '');
       const priorCell =
         prior.length > 0
           ? `<span class="zgm-prior">${t('popup.prior_summary', { n: prior.length, unsold: unsold.length })}</span>`
           : a.round > 1
-            ? `<span class="zgm-prior">${roundLabel(a.round)}</span>`
+            ? `<span class="zgm-prior">${esc(roundLabel(a.round))}</span>`
             : `<span class="zgm-fresh">${t('popup.fresh')}</span>`;
       const lastUnsoldCell = lastUnsold
-        ? `${lastUnsold.date} @ ${fmtPLN(lastUnsold.starting_price_pln)}`
+        ? `${esc(lastUnsold.date)} @ ${fmtPLN(lastUnsold.starting_price_pln)}`
         : '—';
       const watched = key ? watchlist[key] : null;
-      const star = `<button type="button" class="zgm-star ${watched ? 'on' : ''}" data-key="${key || ''}" title="${t(watched ? 'watch.button.remove' : 'watch.button.add')}">${watched ? '★' : '☆'}</button>`;
+      const star = `<button type="button" class="zgm-star ${watched ? 'on' : ''}" data-key="${esc(key || '')}" title="${t(watched ? 'watch.button.remove' : 'watch.button.add')}">${watched ? '★' : '☆'}</button>`;
       const askM2 = (a.area_m2 && a.starting_price_pln != null) ? new Intl.NumberFormat('pl-PL', { maximumFractionDigits: 0 }).format(Math.round(a.starting_price_pln / a.area_m2)) + ' zł/m²' : '—';
       const datesCell = datesCellHtml(a);
       return `
-        <tr data-url="${a.detail_url || ''}">
+        <tr data-url="${esc(safeHref(a.detail_url))}">
           <td class="zgm-star-cell">${star}</td>
           <td>${addr}</td>
-          <td>${t('kind.' + (a.kind || 'unknown'))}</td>
+          <td>${esc(t('kind.' + (a.kind || 'unknown')))}</td>
           <td class="zgm-dates-cell">${datesCell}</td>
           <td>${fmtPLN(a.starting_price_pln)}</td>
           <td>${askM2}</td>
@@ -197,6 +198,7 @@ function renderActive() {
             kind: item.a.kind,
             detail_url: item.a.detail_url,
             city: item.a.city || cityFromKey(key),
+            current_auction: window.ZGM_WATCH.currentAuction(item.prop),
           }
         : {};
       if (cur) await window.ZGM_WATCH.unwatch(key);
@@ -234,22 +236,22 @@ function renderWatching() {
       let statusHtml;
       if (active) {
         const wad = active.wadium_deadline ? `, ${t('popup.col.wadium_by').toLowerCase()} ${wadiumCellHtml(active.wadium_deadline)}` : '';
-        statusHtml = `<span class="zgm-active">${active.date} · ${fmtPLN(active.starting_price_pln)}${wad}</span>` +
+        statusHtml = `<span class="zgm-active">${esc(active.date)} · ${fmtPLN(active.starting_price_pln)}${wad}</span>` +
           (prior.length ? ` <span class="zgm-prior">(${prior.length}×, ${unsold} unsold)</span>` : '');
       } else if (prior.length) {
         statusHtml = `<span class="zgm-historical">${t('popup.watching.historical_only', { n: prior.length, unsold })}</span>`;
       } else {
         statusHtml = '<span class="muted">—</span>';
       }
-      const url = active?.detail_url || entry.detail_url || '';
+      const url = safeHref(active?.detail_url || entry.detail_url);
       const city = prop?.city || entry.city || cityFromKey(key);
-      const addrCell = cityTagHtml(city) + entry.addr;
+      const addrCell = cityTagHtml(city) + esc(entry.addr);
       return `
-        <tr data-url="${url}">
-          <td class="zgm-star-cell"><button type="button" class="zgm-star on" data-key="${key}" title="${t('watch.button.remove')}">★</button></td>
+        <tr data-url="${esc(url)}">
+          <td class="zgm-star-cell"><button type="button" class="zgm-star on" data-key="${esc(key)}" title="${t('watch.button.remove')}">★</button></td>
           <td>${addrCell}</td>
           <td>${statusHtml}</td>
-          <td>${url ? `<a target="_blank" rel="noopener" href="${url}">→</a>` : ''}</td>
+          <td>${url ? `<a target="_blank" rel="noopener" href="${esc(url)}">→</a>` : ''}</td>
         </tr>`;
     })
     .join('');

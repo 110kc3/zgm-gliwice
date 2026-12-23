@@ -185,18 +185,11 @@ async function migrateWatchlistOnce() {
   }
 }
 
-function activeFingerprint(listing) {
-  return {
-    auction_date: listing.auction_date,
-    starting_price_pln: listing.starting_price_pln,
-  };
-}
-
 function sameFingerprint(a, b) {
   if (!a || !b) return false;
   return (
-    a.auction_date === b.auction_date &&
-    a.starting_price_pln === b.starting_price_pln
+    (a.auction_date ?? null) === (b.auction_date ?? null) &&
+    (a.starting_price_pln ?? null) === (b.starting_price_pln ?? null)
   );
 }
 
@@ -248,23 +241,16 @@ async function checkWatchlist() {
 
   for (const [key, entry] of Object.entries(watchlist)) {
     const prop = propsByKey.get(key);
-    const active = prop?.listings.find((l) => l.outcome === 'active');
-    if (!active) {
+    const auction = ZGM_WATCH.currentAuction(prop);
+    if (!auction) {
       if (entry.last_seen_active) {
         await ZGM_WATCH.markSeenActive(key, null);
       }
       continue;
     }
-    const fp = activeFingerprint({
-      auction_date: active.date,
-      starting_price_pln: active.starting_price_pln,
-    });
-    if (sameFingerprint(fp, entry.last_seen_active)) continue;
-    await notifyNewListing(key, entry, {
-      auction_date: active.date,
-      starting_price_pln: active.starting_price_pln,
-    });
-    await ZGM_WATCH.markSeenActive(key, fp);
+    if (sameFingerprint(auction, entry.last_seen_active)) continue;
+    await notifyNewListing(key, entry, auction);
+    await ZGM_WATCH.markSeenActive(key, auction);
   }
   await saveToCache(LAST_CHECK_KEY, Date.now());
 }

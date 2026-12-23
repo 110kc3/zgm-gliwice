@@ -1,5 +1,6 @@
 
 (async function () {
+  const { esc, safeHref } = window.ZGM_HTML;
   const site = window.ZGM_SITES && window.ZGM_SITES.findFor(location.hostname);
   if (!site) return;
 
@@ -129,7 +130,7 @@
 
     if (!prop) {
       injectPanel({
-        title: t('panel.title', { addr: addressRaw }),
+        title: t('panel.title', { addr: esc(addressRaw) }),
         body: `<p>${t('panel.none')}</p>`,
         watchKey: nsKey(address.key),
         watchMeta: {
@@ -147,15 +148,15 @@
     const rows = prior
       .map(
         (l) => `
-        <tr class="zgm-ext-row-${l.outcome}">
-          <td>${l.date ?? '?'}</td>
-          <td>${kindLabel(l.kind)}</td>
+        <tr class="zgm-ext-row-${esc(l.outcome)}">
+          <td>${esc(l.date ?? '?')}</td>
+          <td>${esc(kindLabel(l.kind))}</td>
           <td>${fmtPLN(l.starting_price_pln)}</td>
           <td>${fmtPerM2(l.starting_price_pln, l.area_m2 ?? prop.area_m2)}</td>
-          <td>${outcomeLabel(l)}</td>
+          <td>${esc(outcomeLabel(l))}</td>
           <td>${l.outcome === 'sold' ? fmtPLN(l.final_price_pln) : ''}</td>
-          <td>${l.outcome === 'sold' ? '' : reasonLabel(l.unsold_reason)}</td>
-          <td>${l.source_pdf ? `<a target="_blank" rel="noopener" href="${l.source_pdf}">PDF</a>` : ''}</td>
+          <td>${l.outcome === 'sold' ? '' : esc(reasonLabel(l.unsold_reason))}</td>
+          <td>${pdfLink(l.source_pdf)}</td>
         </tr>`,
       )
       .join('');
@@ -167,9 +168,10 @@
         kind: prop.kind,
         detail_url: location.href,
         city: prop.city || site.city,
+        current_auction: window.ZGM_WATCH.currentAuction(prop),
       },
       title: t('panel.title', {
-        addr: `${prop.street} ${prop.building}${prop.apt ? '/' + prop.apt : ''}`,
+        addr: esc(`${prop.street} ${prop.building}${prop.apt ? '/' + prop.apt : ''}`),
       }),
       body: `
         ${summary}
@@ -204,7 +206,7 @@
       n: prior.length,
       unsold: unsoldCount,
       ask: fmtPLN(startPrice),
-      date: first.date,
+      date: esc(first.date),
       first: fmtPLN(first.starting_price_pln),
       sign,
       delta: fmtPLN(Math.abs(delta)),
@@ -235,7 +237,7 @@
     wrap.innerHTML = `
       <div class="zgm-ext-panel-head">
         <h3>${title}</h3>
-        ${watchKey ? `<button type="button" class="zgm-ext-watch" data-key="${watchKey}">…</button>` : ''}
+        ${watchKey ? `<button type="button" class="zgm-ext-watch" data-key="${esc(watchKey)}">…</button>` : ''}
       </div>
       ${body}
       <p class="zgm-ext-footer">
@@ -265,6 +267,11 @@
     }
   }
 
+
+  function pdfLink(source) {
+    const url = safeHref(source);
+    return url ? `<a target="_blank" rel="noopener" href="${esc(url)}">PDF</a>` : '';
+  }
 
   function currentListing(prop) {
     if (!prop || !prop.listings.length) return null;
@@ -353,12 +360,12 @@
         .filter(isPriorHistory)
         .map(
           (l) => `
-          <tr class="zgm-ext-row-${l.outcome}">
-            <td>${l.date ?? '?'}</td>
+          <tr class="zgm-ext-row-${esc(l.outcome)}">
+            <td>${esc(l.date ?? '?')}</td>
             <td>${fmtPLN(l.starting_price_pln)}</td>
             <td>${fmtPerM2(l.starting_price_pln, l.area_m2 ?? prop.area_m2 ?? fallbackArea)}</td>
-            <td>${outcomeLabel(l)}</td>
-            <td>${noteCell(l)}</td>
+            <td>${esc(outcomeLabel(l))}</td>
+            <td>${esc(noteCell(l))}</td>
           </tr>`,
         )
         .join('')}

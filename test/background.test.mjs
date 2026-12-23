@@ -119,3 +119,18 @@ test('a star saved under a corrected key moves to the current key', async () => 
   assert.deepEqual(Object.keys(worker.storage.watchlist), [STARRED]);
   assert.equal(worker.notifications.length, 0);
 });
+
+test('the auction that is open when the user adds the star is not reported as new', async () => {
+  const remote = dataset();
+  const worker = startWorker({ storage: { 'watchlist:migrated_v2': true }, remote });
+  const star = (listing) => worker.run(`ZGM_WATCH.watch('${STARRED}', { addr: 'Kozielska 62/3', current_auction: ZGM_WATCH.currentAuction({ listings: [${JSON.stringify(listing)}] }) })`);
+  const [listing] = remote.properties.properties[0].listings;
+  delete listing.starting_price_pln;
+  await star(listing);
+  await worker.run('runWatchlistCheck()');
+  assert.equal(worker.notifications.length, 0);
+  listing.starting_price_pln = 80000;
+  await worker.run('runWatchlistCheck()');
+  await worker.run('runWatchlistCheck()');
+  assert.equal(worker.notifications.length, 1);
+});
