@@ -17,10 +17,11 @@
       "area_m2": 58.4,
       "starting_price_pln": 333900,
       "detail_url": "https://zgm-gliwice.pl/rozy-luksemburg-15-4-7-12-2026-r/",
-      "wadium_deadline": "2027-01-19",
-      "viewing_date": "2027-01-11",
+      "bip_url": "https://bip.gliwice.eu/sprzedaz-przetarg-25012027-r-ul-rozy-luksemburg-154-ul-mikolowska-1811-ul-blogoslawionego-czeslawa-59-lokale-mieszkalne-ul-juliusza-kossaka-103-ul-ksawerego-dunikowskiego-16i-al-wojciecha-korfantego-17i-ul-zwyciestwa-349a-lokale-uzytkowe",
       "round": 2,
-      "round_source": "inferred"
+      "round_source": "explicit",
+      "wadium_deadline": "2027-01-19",
+      "viewing_date": "2027-01-11"
     },
     {
       "kind": "mieszkalny",
@@ -44,6 +45,26 @@
     },
     {
       "kind": "mieszkalny",
+      "address_raw": "Bł. Czesława 5/9",
+      "address": {
+        "street": "Bł. Czesława",
+        "street_norm": "bl czeslawa",
+        "building": "5",
+        "apt": "9",
+        "key": "bl czeslawa|5|9",
+        "warning": null
+      },
+      "auction_date": "2027-01-25",
+      "area_m2": 43.33,
+      "starting_price_pln": 218000,
+      "detail_url": "https://zgm-gliwice.pl/bl-czeslawa-5-9-25-01-2027-r/",
+      "wadium_deadline": "2027-01-19",
+      "viewing_date": "2027-01-14",
+      "round": 1,
+      "round_source": "inferred"
+    },
+    {
+      "kind": "mieszkalny",
       "address_raw": "Zawiszy Czarnego 4/3",
       "address": {
         "street": "Zawiszy Czarnego",
@@ -62,6 +83,128 @@
       "round_source": "explicit",
       "wadium_deadline": "2027-02-09",
       "viewing_date": "2027-01-12"
+    },
+    {
+      "kind": "uzytkowy",
+      "address_raw": "Juliusza Kossaka 10/3",
+      "address": {
+        "street": "Juliusza Kossaka",
+        "street_norm": "juliusza kossaka",
+        "building": "10",
+        "apt": "3",
+        "key": "juliusza kossaka|10|3",
+        "warning": null
+      },
+      "auction_date": "2027-01-25",
+      "area_m2": 28.35,
+      "starting_price_pln": 101500,
+      "detail_url": "https://zgm-gliwice.pl/juliusza-kossaka-10-3-25-01-2027-r/",
+      "bip_url": "https://bip.gliwice.eu/sprzedaz-przetarg-25012027-r-ul-rozy-luksemburg-154-ul-mikolowska-1811-ul-blogoslawionego-czeslawa-59-lokale-mieszkalne-ul-juliusza-kossaka-103-ul-ksawerego-dunikowskiego-16i-al-wojciecha-korfantego-17i-ul-zwyciestwa-349a-lokale-uzytkowe",
+      "round": 1,
+      "round_source": "explicit",
+      "wadium_deadline": "2027-01-19",
+      "viewing_date": "2027-01-13"
+    },
+    {
+      "kind": "uzytkowy",
+      "address_raw": "K. Dunikowskiego 16/I",
+      "address": {
+        "street": "K. Dunikowskiego",
+        "street_norm": "k dunikowskiego",
+        "building": "16",
+        "apt": "I",
+        "key": "k dunikowskiego|16|I",
+        "warning": null
+      },
+      "auction_date": "2027-01-25",
+      "area_m2": 37.29,
+      "starting_price_pln": 241600,
+      "detail_url": "https://zgm-gliwice.pl/k-dunikowskiego-16-i-25-01-2027-r/",
+      "wadium_deadline": "2027-01-19",
+      "viewing_date": "2027-01-15",
+      "round": 1,
+      "round_source": "inferred"
+    },
+    {
+      "kind": "uzytkowy",
+      "address_raw": "Al. W. Korfantego 17/I",
+      "address": {
+        "street": "W. Korfantego",
+        "street_norm": "w korfantego",
+        "building": "17",
+        "apt": "I",
+        "key": "w korfantego|17|I",
+        "warning": null
+      },
+      "auction_date": "2027-01-25",
+      "area_m2": 41.14,
+      "starting_price_pln": 120260,
+      "detail_url": "https://zgm-gliwice.pl/al-w-korfantego-17-i-19-10-2026-r/",
+      "wadium_deadline": "2026-10-13",
+      "viewing_date": "2026-10-05",
+      "round": 2,
+      "round_source": "inferred"
+    },
+    {
+      "kind": "uzytkowy",
+      "address_raw": "Zwycięstwa 34/9a",
+      "address": {
+        "street": "Zwycięstwa",
+        "street_norm": "zwyciestwa",
+        "building": "34",
+        "apt": "9A",
+        "key": "zwyciestwa|34|9A",
+        "warning": null
+      },
+      "auction_date": "2027-01-25",
+      "area_m2": 18.06,
+      "starting_price_pln": 71920,
+      "detail_url": "https://zgm-gliwice.pl/zwyciestwa-34-9a-12-10-2026-r/",
+      "bip_url": "https://bip.gliwice.eu/sprzedaz-przetarg-25012027-r-ul-rozy-luksemburg-154-ul-mikolowska-1811-ul-blogoslawionego-czeslawa-59-lokale-mieszkalne-ul-juliusza-kossaka-103-ul-ksawerego-dunikowskiego-16i-al-wojciecha-korfantego-17i-ul-zwyciestwa-349a-lokale-uzytkowe",
+      "round": 4,
+      "round_source": "explicit",
+      "wadium_deadline": "2026-11-24",
+      "viewing_date": "2026-11-18"
+    },
+    {
+      "kind": "mieszkalny",
+      "address_raw": "Mikołowskiej 16/11",
+      "address": {
+        "street": "Mikołowskiej",
+        "street_norm": "mikolowskiej",
+        "building": "16",
+        "apt": "11",
+        "key": "mikolowskiej|16|11",
+        "warning": null
+      },
+      "auction_date": "2027-01-25",
+      "area_m2": 32.43,
+      "starting_price_pln": 185300,
+      "round": 1,
+      "detail_url": "https://bip.gliwice.eu/sprzedaz-przetarg-25012027-r-ul-rozy-luksemburg-154-ul-mikolowska-1811-ul-blogoslawionego-czeslawa-59-lokale-mieszkalne-ul-juliusza-kossaka-103-ul-ksawerego-dunikowskiego-16i-al-wojciecha-korfantego-17i-ul-zwyciestwa-349a-lokale-uzytkowe",
+      "source": "bip",
+      "wadium_deadline": null,
+      "viewing_date": null
+    },
+    {
+      "kind": "mieszkalny",
+      "address_raw": "Błogosławionego Czesława 5/9",
+      "address": {
+        "street": "Błogosławionego Czesława",
+        "street_norm": "blogoslawionego czeslawa",
+        "building": "5",
+        "apt": "9",
+        "key": "blogoslawionego czeslawa|5|9",
+        "warning": null
+      },
+      "auction_date": "2027-01-25",
+      "area_m2": 43.33,
+      "starting_price_pln": 218000,
+      "round": 1,
+      "detail_url": "https://bip.gliwice.eu/sprzedaz-przetarg-25012027-r-ul-rozy-luksemburg-154-ul-mikolowska-1811-ul-blogoslawionego-czeslawa-59-lokale-mieszkalne-ul-juliusza-kossaka-103-ul-ksawerego-dunikowskiego-16i-al-wojciecha-korfantego-17i-ul-zwyciestwa-349a-lokale-uzytkowe",
+      "source": "bip",
+      "wadium_deadline": null,
+      "viewing_date": null
     },
     {
       "kind": "mieszkalny",
@@ -127,11 +270,11 @@
       "kind": "mieszkalny",
       "address_raw": "Mikołowskiej 20/2",
       "address": {
-        "street": "Mikołowskiej",
-        "street_norm": "mikolowskiej",
+        "street": "Mikołowska",
+        "street_norm": "mikolowska",
         "building": "20",
         "apt": "2",
-        "key": "mikolowskiej|20|2",
+        "key": "mikolowska|20|2",
         "warning": null
       },
       "auction_date": "2027-01-04",
@@ -147,11 +290,11 @@
       "kind": "mieszkalny",
       "address_raw": "Mikołowskiej 20/14",
       "address": {
-        "street": "Mikołowskiej",
-        "street_norm": "mikolowskiej",
+        "street": "Mikołowska",
+        "street_norm": "mikolowska",
         "building": "20",
         "apt": "14",
-        "key": "mikolowskiej|20|14",
+        "key": "mikolowska|20|14",
         "warning": null
       },
       "auction_date": "2027-01-04",
@@ -185,6 +328,19 @@
     }
   ],
   "wykaz": [
+    {
+      "wykaz_no": "ZGM/DS/235/2026",
+      "address_raw": "Jagiellońska 46/7",
+      "address": {
+        "street": "Jagiellońska",
+        "street_norm": "jagiellonska",
+        "building": "46",
+        "apt": "7",
+        "key": "jagiellonska|46|7",
+        "warning": null
+      },
+      "published_date": null
+    },
     {
       "wykaz_no": "ZGM/DS/254/2026",
       "address_raw": "Wolności 64/2",
