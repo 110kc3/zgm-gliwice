@@ -140,8 +140,8 @@
       "area_m2": 41.14,
       "starting_price_pln": 120260,
       "detail_url": "https://zgm-gliwice.pl/al-w-korfantego-17-i-19-10-2026-r/",
-      "wadium_deadline": "2026-10-13",
-      "viewing_date": "2026-10-05",
+      "wadium_deadline": "2027-01-19",
+      "viewing_date": "2027-01-11",
       "round": 2,
       "round_source": "inferred"
     },
@@ -163,8 +163,8 @@
       "bip_url": "https://bip.gliwice.eu/sprzedaz-przetarg-25012027-r-ul-rozy-luksemburg-154-ul-mikolowska-1811-ul-blogoslawionego-czeslawa-59-lokale-mieszkalne-ul-juliusza-kossaka-103-ul-ksawerego-dunikowskiego-16i-al-wojciecha-korfantego-17i-ul-zwyciestwa-349a-lokale-uzytkowe",
       "round": 4,
       "round_source": "explicit",
-      "wadium_deadline": "2026-11-24",
-      "viewing_date": "2026-11-18"
+      "wadium_deadline": "2027-01-19",
+      "viewing_date": "2027-01-12"
     },
     {
       "kind": "mieszkalny",

@@ -30,8 +30,8 @@
           "outcome": "active",
           "area_m2": 41.14,
           "detail_url": "https://zgm-gliwice.pl/al-w-korfantego-17-i-19-10-2026-r/",
-          "wadium_deadline": "2026-10-13",
-          "viewing_date": "2026-10-05",
+          "wadium_deadline": "2027-01-19",
+          "viewing_date": "2027-01-11",
           "round_source": "inferred"
         }
       ],
@@ -1141,7 +1141,10 @@
           "bip_url": "https://bip.gliwice.eu/sprzedaz-przetarg-7092026-ul-ignacego-daszynskiego-6510-ul-zwyciestwa-116c-ul-karola-libelta-101-ul-wielkiej-niedzwiedzicy-119-lokale-mieszkalne"
         }
       ],
-      "area_m2": 51.59
+      "area_m2": 51.59,
+      "legacy_keys": [
+        "ignacego daszynskiego|65|10"
+      ]
     },
     {
       "key": "libelta|10|1",
@@ -1205,7 +1208,10 @@
           "bip_url": "https://bip.gliwice.eu/sprzedaz-przetarg-7092026-ul-ignacego-daszynskiego-6510-ul-zwyciestwa-116c-ul-karola-libelta-101-ul-wielkiej-niedzwiedzicy-119-lokale-mieszkalne"
         }
       ],
-      "area_m2": 47.67
+      "area_m2": 47.67,
+      "legacy_keys": [
+        "karola libelta|10|1"
+      ]
     },
     {
       "key": "ignacego daszynskiego|65|",
@@ -1338,7 +1344,10 @@
           "bip_url": "https://bip.gliwice.eu/sprzedaz-przetarg-17082026-ul-swietojanska-393-ul-konstantego-damrota-94-lokale-mieszkalne-al-wojciecha-korfantego-17i-ul-chorzowska-4012-lokale-uzytkowe-rejon-ul-gornych-walow-31-31agaraz-nr-1-rejon-ulic-mieleckiego-i-plebiscytowejgaraz-nr-11"
         }
       ],
-      "area_m2": 47.5
+      "area_m2": 47.5,
+      "legacy_keys": [
+        "swietojanskiej|39|3"
+      ]
     },
     {
       "key": "chorzowska|40|12",
@@ -1390,7 +1399,10 @@
           "bip_url": "https://bip.gliwice.eu/sprzedaz-przetarg-17082026-ul-swietojanska-393-ul-konstantego-damrota-94-lokale-mieszkalne-al-wojciecha-korfantego-17i-ul-chorzowska-4012-lokale-uzytkowe-rejon-ul-gornych-walow-31-31agaraz-nr-1-rejon-ulic-mieleckiego-i-plebiscytowejgaraz-nr-11"
         }
       ],
-      "area_m2": 49
+      "area_m2": 49,
+      "legacy_keys": [
+        "chorzowskiej|40|12"
+      ]
     },
     {
       "key": "plebiscytowa mieleckiego|0|garaz-11",
@@ -2229,7 +2241,10 @@
           "area_m2": 73.95
         }
       ],
-      "area_m2": 73.95
+      "area_m2": 73.95,
+      "legacy_keys": [
+        "zabrskiej|30|2"
+      ]
     },
     {
       "key": "harcerska|13|3",
@@ -2279,7 +2294,10 @@
           "area_m2": 47.55
         }
       ],
-      "area_m2": 47.55
+      "area_m2": 47.55,
+      "legacy_keys": [
+        "harcerskiej|13|3"
+      ]
     },
     {
       "key": "styczynskiego|10|13",
@@ -2466,7 +2484,10 @@
           "area_m2": 42.37
         }
       ],
-      "area_m2": 42.37
+      "area_m2": 42.37,
+      "legacy_keys": [
+        "piwnej|13|7"
+      ]
     },
     {
       "key": "zwyciestwa|38|8",
@@ -2584,6 +2605,9 @@
           "source_pdf": "https://zgm-gliwice.pl/wp-content/uploads/2026/03/23.02.2026-r.-wyniki-przetargow.pdf",
           "notes": []
         }
+      ],
+      "legacy_keys": [
+        "sportowej|6|2"
       ]
     },
     {
@@ -2745,7 +2769,10 @@
           "area_m2": 65.21
         }
       ],
-      "area_m2": 65.21
+      "area_m2": 65.21,
+      "legacy_keys": [
+        "piastowskiej|12|6"
+      ]
     },
     {
       "key": "jagiellonskiej|1|24",
@@ -3393,6 +3420,9 @@
           "source_pdf": "https://zgm-gliwice.pl/wp-content/uploads/2025/10/29.09.2025-r.-wyniki-przetargow.pdf",
           "notes": []
         }
+      ],
+      "legacy_keys": [
+        "kurpiowskiej|16|"
       ]
     },
     {
@@ -3456,7 +3486,10 @@
           "area_m2": 41.33
         }
       ],
-      "area_m2": 41.33
+      "area_m2": 41.33,
+      "legacy_keys": [
+        "brzozowej|47|10"
+      ]
     },
     {
       "key": "jasinskiego|11|3",
@@ -4358,7 +4391,10 @@
           "area_m2": 63.79
         }
       ],
-      "area_m2": 63.79
+      "area_m2": 63.79,
+      "legacy_keys": [
+        "arkonskiej|10|8"
+      ]
     },
     {
       "key": "plebanskiej|6|11",
@@ -5201,7 +5237,10 @@
           "area_m2": 46.59
         }
       ],
-      "area_m2": 46.59
+      "area_m2": 46.59,
+      "legacy_keys": [
+        "bl czeslawa|82|8"
+      ]
     },
     {
       "key": "zawiszy czarnego|12|10",
@@ -5526,7 +5565,10 @@
           "area_m2": 74.52
         }
       ],
-      "area_m2": 74.52
+      "area_m2": 74.52,
+      "legacy_keys": [
+        "sredniej|24|4"
+      ]
     },
     {
       "key": "korfantego|23|3",
@@ -6569,8 +6611,8 @@
           "outcome": "active",
           "area_m2": 18.06,
           "detail_url": "https://zgm-gliwice.pl/zwyciestwa-34-9a-12-10-2026-r/",
-          "wadium_deadline": "2026-11-24",
-          "viewing_date": "2026-11-18",
+          "wadium_deadline": "2027-01-19",
+          "viewing_date": "2027-01-12",
           "bip_url": "https://bip.gliwice.eu/sprzedaz-przetarg-25012027-r-ul-rozy-luksemburg-154-ul-mikolowska-1811-ul-blogoslawionego-czeslawa-59-lokale-mieszkalne-ul-juliusza-kossaka-103-ul-ksawerego-dunikowskiego-16i-al-wojciecha-korfantego-17i-ul-zwyciestwa-349a-lokale-uzytkowe"
         },
         {
@@ -6815,7 +6857,10 @@
           "area_m2": 15.62
         }
       ],
-      "area_m2": 15.62
+      "area_m2": 15.62,
+      "legacy_keys": [
+        "paulinskiej|5|1"
+      ]
     },
     {
       "key": "krolowej jadwigi|8|9",
