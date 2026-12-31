@@ -167,6 +167,46 @@
       "viewing_date": "2027-01-12"
     },
     {
+      "kind": "uzytkowy",
+      "address_raw": "Prymasa Stefana Wyszyńskiego 14D/V",
+      "address": {
+        "street": "Prymasa Stefana Wyszyńskiego",
+        "street_norm": "prymasa stefana wyszynskiego",
+        "building": "14D",
+        "apt": "V",
+        "key": "prymasa stefana wyszynskiego|14D|V",
+        "warning": null
+      },
+      "auction_date": "2027-03-08",
+      "area_m2": null,
+      "starting_price_pln": 3832470,
+      "detail_url": "https://zgm-gliwice.pl/prymasa-stefana-wyszynskiego-14d-v-14-12-2026-r/",
+      "wadium_deadline": "2027-03-02",
+      "viewing_date": "2027-02-02",
+      "round": 2,
+      "round_source": "inferred"
+    },
+    {
+      "kind": "uzytkowy",
+      "address_raw": "Zwycięstwa 3/IV",
+      "address": {
+        "street": "Zwycięstwa",
+        "street_norm": "zwyciestwa",
+        "building": "3",
+        "apt": "IV",
+        "key": "zwyciestwa|3|IV",
+        "warning": null
+      },
+      "auction_date": "2027-03-08",
+      "area_m2": 141.85,
+      "starting_price_pln": 822800,
+      "detail_url": "https://zgm-gliwice.pl/zwyciestwa-3-iv-08-03-2027-r/",
+      "wadium_deadline": "2027-03-02",
+      "viewing_date": "2027-02-04",
+      "round": 1,
+      "round_source": "inferred"
+    },
+    {
       "kind": "mieszkalny",
       "address_raw": "Mikołowskiej 16/11",
       "address": {

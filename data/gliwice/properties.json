@@ -3,6 +3,41 @@
   "city": "gliwice",
   "properties": [
     {
+      "key": "prymasa stefana wyszynskiego|14D|V",
+      "street": "Prymasa Stefana Wyszyńskiego",
+      "street_norm": "prymasa stefana wyszynskiego",
+      "building": "14D",
+      "apt": "V",
+      "kind": "uzytkowy",
+      "listings": [
+        {
+          "date": "2026-12-14",
+          "round": 1,
+          "kind": "uzytkowy",
+          "starting_price_pln": 4258300,
+          "outcome": "unsold",
+          "unsold_reason": "no_deposits",
+          "final_price_pln": null,
+          "source_pdf": "https://zgm-gliwice.pl/wp-content/uploads/2026/12/14.12.2026-r.-wyniki-przetargow.pdf",
+          "notes": [],
+          "round_source": "inferred",
+          "detail_url": "https://zgm-gliwice.pl/prymasa-stefana-wyszynskiego-14d-v-14-12-2026-r/"
+        },
+        {
+          "date": "2027-03-08",
+          "round": 2,
+          "kind": "uzytkowy",
+          "starting_price_pln": 3832470,
+          "outcome": "active",
+          "area_m2": null,
+          "detail_url": "https://zgm-gliwice.pl/prymasa-stefana-wyszynskiego-14d-v-14-12-2026-r/",
+          "wadium_deadline": "2027-03-02",
+          "viewing_date": "2027-02-02",
+          "round_source": "inferred"
+        }
+      ]
+    },
+    {
       "key": "w korfantego|17|I",
       "street": "W. Korfantego",
       "street_norm": "w korfantego",
@@ -130,29 +165,6 @@
         }
       ],
       "area_m2": 32.43
-    },
-    {
-      "key": "prymasa stefana wyszynskiego|14D|V",
-      "street": "Prymasa Stefana Wyszyńskiego",
-      "street_norm": "prymasa stefana wyszynskiego",
-      "building": "14D",
-      "apt": "V",
-      "kind": "uzytkowy",
-      "listings": [
-        {
-          "date": "2026-12-14",
-          "round": 1,
-          "kind": "uzytkowy",
-          "starting_price_pln": 4258300,
-          "outcome": "unsold",
-          "unsold_reason": "no_deposits",
-          "final_price_pln": null,
-          "source_pdf": "https://zgm-gliwice.pl/wp-content/uploads/2026/12/14.12.2026-r.-wyniki-przetargow.pdf",
-          "notes": [],
-          "round_source": "inferred",
-          "detail_url": "https://zgm-gliwice.pl/prymasa-stefana-wyszynskiego-14d-v-14-12-2026-r/"
-        }
-      ]
     },
     {
       "key": "przyjazni|9|5",
@@ -7138,16 +7150,30 @@
       "street_norm": "zwyciestwa",
       "building": "3",
       "apt": "IV",
-      "kind": "unknown",
+      "kind": "uzytkowy",
       "listings": [
+        {
+          "date": "2027-03-08",
+          "round": 1,
+          "kind": "uzytkowy",
+          "starting_price_pln": 822800,
+          "outcome": "active",
+          "area_m2": 141.85,
+          "detail_url": "https://zgm-gliwice.pl/zwyciestwa-3-iv-08-03-2027-r/",
+          "wadium_deadline": "2027-03-02",
+          "viewing_date": "2027-02-04",
+          "round_source": "inferred"
+        },
         {
           "date": null,
           "round": null,
           "kind": "unknown",
           "outcome": "announced",
-          "wykaz_no": "ZGM/DS/221/2026"
+          "wykaz_no": "ZGM/DS/221/2026",
+          "area_m2": 141.85
         }
-      ]
+      ],
+      "area_m2": 141.85
     },
     {
       "key": "krakusa|20|8",
